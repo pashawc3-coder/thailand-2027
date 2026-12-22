@@ -1,0 +1,71 @@
+name: Deploy or Hide Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    # 15:00 UTC on Dec 23 = 18:00 MSK (plus backup tick at 15:15 UTC)
+    - cron: '0 15 23 12 *'
+    - cron: '15 15 23 12 *'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare site or hidden placeholder
+        run: |
+          mkdir -p _site
+          NOW_TS=$(date -u +%s)
+          HIDE_TS=$(date -u -d "2026-12-23 14:55:00" +%s)
+          if [ "$NOW_TS" -ge "$HIDE_TS" ]; then
+            echo "Cutoff reached (>= 2026-12-23 18:00 MSK) — deploying hidden stub."
+            cat > _site/index.html <<'EOF'
+          <!DOCTYPE html>
+          <html lang="ru">
+          <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <meta name="robots" content="noindex, nofollow">
+            <title>Страница закрыта</title>
+            <style>
+              body { font-family: system-ui, sans-serif; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; background: #0f172a; color: #94a3b8; }
+            </style>
+          </head>
+          <body><div>Страница закрыта</div></body>
+          </html>
+          EOF
+          else
+            echo "Before cutoff — deploying active presentation."
+            cp index.html _site/
+            [ -f hero.jpg ] && cp hero.jpg _site/
+            [ -d img ] && cp -r img _site/
+            touch _site/.nojekyll
+          fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '_site'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
