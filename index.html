@@ -5,425 +5,596 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
   <title>Саша и Лера, погнали в Таиланд! · 13–28 февраля 2027</title>
-  <meta name="description" content="Бангкок · Паттайя · Остров Ко Самет · На-Джомтьен · Emirates + 4 топовых отеля с завтраками на 13 ночей (~130 тыс. ₽ с человека)." />
+  <meta name="description" content="Ровно 2 недели отпуска: Emirates (163 335 ₽ за пару / ~151 900 ₽ с кэшбэком) + 4 топ-отеля (108 140 ₽ за пару, 13 из 13 ночей с завтраками), парусный катамаран на Ко Пай, Ко Самет и новый The Standard 2025." />
   <meta property="og:title" content="Саша и Лера, погнали с нами в Таиланд! 🌴 13–28 февраля 2027" />
-  <meta property="og:description" content="Emirates + 4 стильных отеля с завтраками (~8 318 ₽/ночь), парусный катамаран на необитаемые острова, белый песок Ко Самета и бич-клаб The Standard." />
+  <meta property="og:description" content="Emirates (Сб 13.02 → Вс 28.02) + 4 инстаграм-отеля с завтраками 13/13 ночей (108 140 ₽ за пару), катамаран на Ко Пай, Ко Самет и 1-я линия The Standard 2025." />
   <meta property="og:url" content="https://pashawc3-coder.github.io/thailand-2027/" />
-  <meta property="og:image" content="https://pashawc3-coder.github.io/thailand-2027/hero.jpg" />
+  <meta property="og:image" content="https://pashawc3-coder.github.io/thailand-2027/hero.jpg?v=2" />
   <meta property="og:image:type" content="image/jpeg" />
-  <meta property="og:image:width" content="1344" />
-  <meta property="og:image:height" content="756" />
+  <meta property="og:image:width" content="1376" />
+  <meta property="og:image:height" content="768" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://pashawc3-coder.github.io/thailand-2027/hero.jpg" />
+  <meta name="twitter:image" content="https://pashawc3-coder.github.io/thailand-2027/hero.jpg?v=2" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #071318;
-      --bg-card: #0e1f26;
-      --bg-card-hover: #132932;
-      --surface-light: #162f3a;
-      --accent: #ff7e47;
-      --accent-soft: rgba(255, 126, 71, 0.14);
-      --teal: #2dd4bf;
-      --teal-soft: rgba(45, 212, 191, 0.13);
-      --gold: #fbbf24;
-      --gold-soft: rgba(251, 191, 36, 0.14);
-      --text: #f3f7f8;
-      --muted: #9eb5be;
-      --border: rgba(255, 255, 255, 0.09);
-      --radius: 22px;
-      --shadow: 0 20px 50px rgba(0, 0, 0, 0.42);
+      --bg: #FAF6F0;
+      --bg-warm: #F3ECE1;
+      --card: #FFFFFF;
+      --ink: #0F2B34;
+      --ink-soft: #3D555E;
+      --muted: #6A8088;
+      --coral: #E05A2B;
+      --coral-dark: #C2461C;
+      --coral-soft: #FFF0E8;
+      --teal: #0D8A82;
+      --teal-soft: #E5F6F4;
+      --gold: #B7791F;
+      --gold-soft: #FEF6E4;
+      --border: rgba(15, 43, 52, 0.10);
+      --border-strong: rgba(15, 43, 52, 0.16);
+      --shadow-sm: 0 6px 20px rgba(15, 43, 52, 0.06);
+      --shadow-md: 0 16px 42px rgba(15, 43, 52, 0.09);
+      --shadow-lg: 0 24px 60px rgba(15, 43, 52, 0.13);
+      --radius: 24px;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: radial-gradient(circle at 15% 0%, #10323d 0%, var(--bg) 42%), var(--bg);
-      color: var(--text);
+      background:
+        radial-gradient(circle at 88% 4%, rgba(224, 90, 43, 0.08) 0%, transparent 34%),
+        radial-gradient(circle at 8% 12%, rgba(13, 138, 130, 0.08) 0%, transparent 32%),
+        var(--bg);
+      color: var(--ink);
       line-height: 1.58;
       -webkit-font-smoothing: antialiased;
     }
 
     .container {
-      max-width: 1080px;
+      max-width: 1120px;
       margin: 0 auto;
       padding: 0 20px;
     }
 
-    /* Sticky quick nav */
+    /* Sticky Top Nav */
     .topnav {
       position: sticky;
       top: 0;
-      z-index: 50;
+      z-index: 60;
+      background: rgba(250, 246, 240, 0.88);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      background: rgba(7, 19, 24, 0.82);
       border-bottom: 1px solid var(--border);
     }
 
     .topnav-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      padding: 12px 20px;
-      max-width: 1080px;
-      margin: 0 auto;
+      gap: 14px;
       overflow-x: auto;
       scrollbar-width: none;
     }
-
     .topnav-inner::-webkit-scrollbar { display: none; }
 
     .brand {
-      font-weight: 800;
-      font-size: 0.95rem;
-      letter-spacing: -0.02em;
-      white-space: nowrap;
-      color: #fff;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 9px;
+      font-weight: 800;
+      font-size: 0.94rem;
+      color: var(--ink);
+      white-space: nowrap;
+      letter-spacing: -0.02em;
     }
 
     .brand-dot {
-      width: 9px;
-      height: 9px;
+      width: 10px;
+      height: 10px;
       border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent), var(--gold));
-      box-shadow: 0 0 12px var(--accent);
+      background: linear-gradient(135deg, var(--coral), #F59E0B);
+      box-shadow: 0 0 10px rgba(224, 90, 43, 0.45);
     }
 
     .nav-links {
       display: flex;
-      gap: 8px;
+      align-items: center;
+      gap: 6px;
     }
 
     .nav-links a {
-      color: var(--muted);
       text-decoration: none;
+      color: var(--ink-soft);
       font-size: 0.84rem;
       font-weight: 600;
-      padding: 6px 12px;
+      padding: 7px 13px;
       border-radius: 999px;
       white-space: nowrap;
-      transition: all 0.2s ease;
+      transition: all 0.18s ease;
     }
 
     .nav-links a:hover {
-      color: #fff;
-      background: rgba(255, 255, 255, 0.08);
+      color: var(--ink);
+      background: rgba(15, 43, 52, 0.06);
     }
 
-    /* Hero */
+    .nav-links a.nav-cta {
+      background: var(--coral);
+      color: #fff;
+    }
+    .nav-links a.nav-cta:hover {
+      background: var(--coral-dark);
+      color: #fff;
+    }
+
+    /* HERO */
     .hero {
-      padding: 34px 0 46px;
+      padding: 26px 0 42px;
     }
 
     .hero-card {
-      position: relative;
-      background: linear-gradient(160deg, #112a34 0%, #0a1920 100%);
-      border: 1px solid rgba(255, 255, 255, 0.13);
-      border-radius: 28px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 30px;
       overflow: hidden;
-      box-shadow: var(--shadow);
+      box-shadow: var(--shadow-lg);
     }
 
-    .hero-media {
+    .hero-photo-wrap {
       position: relative;
       width: 100%;
-      aspect-ratio: 16 / 10;
-      max-height: 540px;
-      background: linear-gradient(135deg, #123c4a, #1d5c63, #e07a47);
+      aspect-ratio: 16 / 9;
+      max-height: 580px;
       overflow: hidden;
+      background: #D9EAE8;
+      cursor: zoom-in;
     }
 
-    .hero-media img {
+    .hero-photo-wrap img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center 28%;
+      object-position: center 22%;
       display: block;
+      transition: transform 0.5s ease;
     }
 
-    .hero-media::after {
+    .hero-photo-wrap:hover img {
+      transform: scale(1.015);
+    }
+
+    .hero-photo-wrap::after {
       content: '';
       position: absolute;
       inset: 0;
-      background: linear-gradient(to bottom, rgba(7,19,24,0.08) 40%, rgba(10,25,32,0.92) 96%, #0a1920 100%);
+      background: linear-gradient(to bottom, rgba(15,43,52,0.12) 0%, transparent 28%, transparent 72%, rgba(15,43,52,0.38) 100%);
       pointer-events: none;
     }
 
-    .hero-badge-top {
+    .hero-top-chips {
       position: absolute;
       top: 18px;
       left: 18px;
+      right: 18px;
       z-index: 3;
-      background: rgba(7, 19, 24, 0.78);
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(255, 255, 255, 0.18);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      pointer-events: none;
+    }
+
+    .glass-chip {
+      background: rgba(15, 43, 52, 0.72);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
       padding: 7px 14px;
       border-radius: 999px;
       font-size: 0.8rem;
       font-weight: 700;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.01em;
     }
 
-    .hero-body {
-      position: relative;
-      z-index: 4;
-      padding: 8px 28px 32px;
-      margin-top: -36px;
+    .glass-chip.coral {
+      background: rgba(224, 90, 43, 0.90);
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+
+    .hero-content {
+      padding: 28px 32px 32px;
+    }
+
+    .hero-intro {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 18px;
+      margin-bottom: 24px;
     }
 
     .eyebrow {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      color: var(--teal);
+      gap: 7px;
       background: var(--teal-soft);
-      border: 1px solid rgba(45, 212, 191, 0.28);
-      padding: 5px 13px;
+      color: var(--teal);
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      padding: 6px 13px;
       border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 700;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     h1 {
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: clamp(2rem, 4.8vw, 3.3rem);
-      line-height: 1.12;
-      margin-bottom: 14px;
-      letter-spacing: -0.01em;
+      font-size: clamp(2rem, 4.4vw, 3.25rem);
+      line-height: 1.09;
+      color: var(--ink);
+      letter-spacing: -0.015em;
+      margin-bottom: 10px;
     }
 
     h1 span {
-      color: var(--accent);
+      color: var(--coral);
       font-style: italic;
     }
 
     .hero-lead {
-      font-size: clamp(1rem, 2vw, 1.14rem);
-      color: #d1e1e6;
-      max-width: 780px;
-      margin-bottom: 24px;
+      font-size: clamp(0.98rem, 1.8vw, 1.08rem);
+      color: var(--ink-soft);
+      max-width: 720px;
     }
 
-    .hero-pills {
+    .hero-total-callout {
+      background: linear-gradient(135deg, #0F2B34 0%, #154552 100%);
+      color: #fff;
+      border-radius: 20px;
+      padding: 16px 22px;
+      min-width: 265px;
+      box-shadow: 0 12px 28px rgba(15, 43, 52, 0.18);
+    }
+
+    .hero-total-callout .t-label {
+      font-size: 0.73rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #9DD6D1;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .hero-total-callout .t-val {
+      font-size: 1.65rem;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    .hero-total-callout .t-sub {
+      font-size: 0.8rem;
+      color: #D9ECEF;
+      margin-top: 4px;
+    }
+
+    /* Key Hero Parameters Dashboard */
+    .hero-params {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
-      gap: 12px;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 14px;
     }
 
-    .stat-pill {
-      background: rgba(255, 255, 255, 0.045);
+    .param-box {
+      background: var(--bg);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 14px 16px;
+      border-radius: 18px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 6px;
     }
 
-    .stat-pill .label {
-      font-size: 0.76rem;
+    .param-box.flight-out { grid-column: span 6; border-left: 4px solid var(--teal); }
+    .param-box.flight-back { grid-column: span 6; border-left: 4px solid var(--coral); }
+    .param-box.cost-flight { grid-column: span 6; background: #FFFDF9; border: 1px solid rgba(183, 121, 31, 0.28); }
+    .param-box.cost-hotels { grid-column: span 6; background: #F5FBF9; border: 1px solid rgba(13, 138, 130, 0.28); }
+
+    .p-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.74rem;
+      font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--muted);
-      margin-bottom: 4px;
     }
 
-    .stat-pill .value {
-      font-size: 1.12rem;
+    .p-tag.teal { color: var(--teal); }
+    .p-tag.coral { color: var(--coral); }
+    .p-tag.gold { color: var(--gold); }
+
+    .p-main {
+      font-size: 1.04rem;
       font-weight: 800;
-      color: #fff;
+      color: var(--ink);
+      line-height: 1.3;
     }
 
-    .stat-pill .sub {
-      font-size: 0.78rem;
-      color: var(--teal);
-      margin-top: 2px;
+    .p-main .big-num {
+      font-size: 1.42rem;
+      color: var(--ink);
+    }
+
+    .p-main .accent-num {
+      font-size: 1.42rem;
+      color: var(--coral);
+    }
+
+    .p-sub {
+      font-size: 0.83rem;
+      color: var(--ink-soft);
+      line-height: 1.42;
+    }
+
+    .breakfast-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--teal);
+      color: #fff;
+      font-size: 0.77rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    @media (max-width: 820px) {
+      .param-box.flight-out,
+      .param-box.flight-back,
+      .param-box.cost-flight,
+      .param-box.cost-hotels {
+        grid-column: span 12;
+      }
+      .hero-content { padding: 20px 18px 24px; }
+      .hero-total-callout { width: 100%; }
     }
 
     /* Sections */
     section {
-      padding: 36px 0;
+      padding: 40px 0;
     }
 
     .section-head {
-      margin-bottom: 24px;
+      margin-bottom: 26px;
     }
 
-    .section-tag {
+    .section-kicker {
       font-size: 0.78rem;
-      font-weight: 700;
+      font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.09em;
-      color: var(--accent);
+      color: var(--coral);
       margin-bottom: 6px;
     }
 
     h2 {
       font-family: 'Playfair Display', Georgia, serif;
-      font-size: clamp(1.65rem, 3.5vw, 2.35rem);
-      line-height: 1.18;
+      font-size: clamp(1.7rem, 3.4vw, 2.45rem);
+      line-height: 1.15;
+      color: var(--ink);
       margin-bottom: 8px;
     }
 
     .section-desc {
-      color: var(--muted);
-      max-width: 720px;
+      color: var(--ink-soft);
+      max-width: 740px;
       font-size: 0.98rem;
     }
 
-    /* Route 4-step strip */
-    .route-grid {
+    /* 4 Selling Drivers */
+    .drivers-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    @media (max-width: 960px) {
+      .drivers-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 560px) {
+      .drivers-grid { grid-template-columns: 1fr; }
+    }
+
+    .driver-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .driver-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .driver-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      margin-bottom: 14px;
+    }
+
+    .driver-icon.c1 { background: var(--gold-soft); }
+    .driver-icon.c2 { background: var(--coral-soft); }
+    .driver-icon.c3 { background: #EEF2FF; }
+    .driver-icon.c4 { background: var(--teal-soft); }
+
+    .driver-card h3 {
+      font-size: 1.06rem;
+      font-weight: 800;
+      margin-bottom: 7px;
+      color: var(--ink);
+    }
+
+    .driver-card p {
+      font-size: 0.89rem;
+      color: var(--ink-soft);
+    }
+
+    /* Route 4-step strip */
+    .route-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
       gap: 14px;
+      margin-top: 22px;
+    }
+
+    @media (max-width: 900px) {
+      .route-strip { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 540px) {
+      .route-strip { grid-template-columns: 1fr; }
     }
 
     .route-step {
-      background: var(--bg-card);
+      background: var(--bg-warm);
       border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px;
-      position: relative;
-      overflow: hidden;
+      border-radius: 20px;
+      padding: 18px;
     }
 
-    .route-step .step-num {
+    .route-step .r-num {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
-      width: 30px;
-      height: 30px;
-      border-radius: 50%;
-      background: var(--accent-soft);
-      color: var(--accent);
+      gap: 7px;
+      font-size: 0.76rem;
       font-weight: 800;
-      font-size: 0.85rem;
-      margin-bottom: 12px;
-    }
-
-    .route-step .dates {
-      font-size: 0.82rem;
-      color: var(--teal);
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
-
-    .route-step h3 {
-      font-size: 1.15rem;
+      color: var(--coral);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
       margin-bottom: 6px;
     }
 
-    .route-step p {
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    /* Flight card */
-    .flight-box {
-      background: linear-gradient(135deg, #132833, #0e1e26);
-      border: 1px solid rgba(251, 191, 36, 0.25);
-      border-radius: var(--radius);
-      padding: 22px 24px;
-      display: grid;
-      grid-template-columns: 1.4fr 1fr;
-      gap: 20px;
-      align-items: center;
-    }
-
-    @media (max-width: 760px) {
-      .flight-box { grid-template-columns: 1fr; }
-      .hero-body { padding: 8px 18px 24px; }
-    }
-
-    .flight-legs {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .leg {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-      background: rgba(255, 255, 255, 0.035);
-      padding: 12px 14px;
-      border-radius: 14px;
-      border: 1px solid var(--border);
-    }
-
-    .leg-tag {
-      background: var(--gold-soft);
-      color: var(--gold);
-      font-weight: 700;
-      font-size: 0.75rem;
-      padding: 3px 9px;
-      border-radius: 999px;
-    }
-
-    .leg-time {
-      font-weight: 700;
-      font-size: 0.95rem;
-    }
-
-    .leg-meta {
-      font-size: 0.82rem;
-      color: var(--muted);
-      width: 100%;
-    }
-
-    .flight-price-panel {
-      background: rgba(0, 0, 0, 0.24);
-      border-radius: 18px;
-      padding: 18px;
-      border: 1px solid var(--border);
-    }
-
-    .flight-price-panel .big {
-      font-size: 1.7rem;
+    .route-step h3 {
+      font-size: 1.08rem;
       font-weight: 800;
-      color: var(--gold);
-      line-height: 1.15;
+      margin-bottom: 5px;
     }
 
-    .flight-price-panel .note {
-      font-size: 0.83rem;
-      color: var(--muted);
-      margin-top: 6px;
+    .route-step p {
+      font-size: 0.86rem;
+      color: var(--ink-soft);
     }
 
-    /* Hotel Cards */
+    /* HOTEL CARDS WITH 3-PHOTO GALLERY */
     .hotels-stack {
       display: flex;
       flex-direction: column;
-      gap: 22px;
+      gap: 28px;
     }
 
     .hotel-card {
-      background: var(--bg-card);
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 26px;
-      box-shadow: 0 12px 32px rgba(0,0,0,0.25);
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
     }
 
-    .hotel-top {
+    .hotel-gallery {
+      display: grid;
+      grid-template-columns: 1.65fr 1fr;
+      grid-template-rows: 175px 175px;
+      gap: 6px;
+      background: var(--bg-warm);
+      padding: 6px;
+    }
+
+    .gallery-shot {
+      position: relative;
+      overflow: hidden;
+      border-radius: 18px;
+      cursor: zoom-in;
+      background: #E2ECEA;
+    }
+
+    .gallery-shot.main-shot {
+      grid-row: span 2;
+      border-radius: 22px 14px 14px 14px;
+    }
+
+    .gallery-shot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .gallery-shot:hover img {
+      transform: scale(1.04);
+    }
+
+    .shot-caption {
+      position: absolute;
+      left: 10px;
+      bottom: 10px;
+      background: rgba(15, 43, 52, 0.72);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      max-width: calc(100% - 20px);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    @media (max-width: 720px) {
+      .hotel-gallery {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 220px 125px;
+      }
+      .gallery-shot.main-shot {
+        grid-column: span 2;
+        grid-row: span 1;
+        border-radius: 20px 20px 12px 12px;
+      }
+    }
+
+    .hotel-body {
+      padding: 24px 26px 26px;
+    }
+
+    @media (max-width: 640px) {
+      .hotel-body { padding: 18px; }
+    }
+
+    .hotel-header {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
@@ -434,422 +605,716 @@
       margin-bottom: 18px;
     }
 
-    .hotel-meta-badges {
+    .badges-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 7px;
       margin-bottom: 8px;
     }
 
     .badge {
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       font-weight: 700;
-      padding: 4px 10px;
+      padding: 4px 11px;
       border-radius: 999px;
     }
 
-    .badge-teal { background: var(--teal-soft); color: var(--teal); }
-    .badge-orange { background: var(--accent-soft); color: var(--accent); }
-    .badge-gold { background: var(--gold-soft); color: var(--gold); }
+    .b-teal { background: var(--teal-soft); color: var(--teal); }
+    .b-gold { background: var(--gold-soft); color: var(--gold); }
+    .b-coral { background: var(--coral-soft); color: var(--coral); }
+    .b-ink { background: rgba(15,43,52,0.07); color: var(--ink); }
 
-    .hotel-title {
-      font-size: clamp(1.25rem, 2.5vw, 1.55rem);
-      font-weight: 800;
+    .hotel-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+      font-weight: 700;
+      color: var(--ink);
       margin-bottom: 4px;
     }
 
-    .hotel-room {
+    .hotel-room-line {
       font-size: 0.9rem;
-      color: var(--muted);
+      color: var(--ink-soft);
     }
 
-    .hotel-price-box {
-      text-align: right;
-      background: rgba(255, 126, 71, 0.09);
-      border: 1px solid rgba(255, 126, 71, 0.28);
+    .hotel-price-pill {
+      background: var(--coral-soft);
+      border: 1px solid rgba(224, 90, 43, 0.25);
+      border-radius: 18px;
       padding: 12px 18px;
-      border-radius: 16px;
-      min-width: 215px;
+      text-align: right;
+      min-width: 225px;
     }
 
     @media (max-width: 640px) {
-      .hotel-price-box { text-align: left; width: 100%; }
-      .hotel-card { padding: 20px; }
+      .hotel-price-pill { width: 100%; text-align: left; }
     }
 
-    .hotel-price-box .per-night {
-      font-size: 1.38rem;
+    .hotel-price-pill .hp-total {
+      font-size: 1.42rem;
       font-weight: 800;
-      color: #fff;
+      color: var(--ink);
+      line-height: 1.15;
     }
 
-    .hotel-price-box .per-night small {
+    .hotel-price-pill .hp-night {
       font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--accent);
+      font-weight: 700;
+      color: var(--coral);
+      margin-top: 2px;
     }
 
-    .hotel-price-box .total-stay {
-      font-size: 0.82rem;
-      color: #d3e2e7;
+    .hotel-price-pill .hp-bf {
+      font-size: 0.78rem;
+      color: var(--teal);
+      font-weight: 700;
       margin-top: 3px;
     }
 
     .hotel-cols {
       display: grid;
       grid-template-columns: 1fr 1.15fr;
-      gap: 20px;
+      gap: 18px;
     }
 
-    @media (max-width: 800px) {
+    @media (max-width: 820px) {
       .hotel-cols { grid-template-columns: 1fr; }
     }
 
-    .why-box, .perks-box {
-      background: rgba(255, 255, 255, 0.028);
+    .info-panel {
+      background: var(--bg);
       border: 1px solid var(--border);
-      border-radius: 16px;
+      border-radius: 18px;
       padding: 16px 18px;
     }
 
-    .box-title {
-      font-size: 0.82rem;
+    .info-panel h4 {
+      font-size: 0.78rem;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.07em;
       font-weight: 800;
       margin-bottom: 10px;
       display: flex;
       align-items: center;
-      gap: 7px;
+      gap: 6px;
     }
 
-    .why-box .box-title { color: var(--teal); }
-    .perks-box .box-title { color: var(--gold); }
+    .info-panel.why h4 { color: var(--teal); }
+    .info-panel.perks h4 { color: var(--gold); }
 
-    .why-box p {
-      font-size: 0.92rem;
-      color: #dce8ec;
-      margin-bottom: 10px;
+    .info-panel p {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
     }
 
-    .transit-callout {
+    .transit-note {
       margin-top: 12px;
       padding: 12px 14px;
-      background: rgba(45, 212, 191, 0.08);
+      background: #FFFFFF;
       border-left: 3px solid var(--teal);
       border-radius: 10px;
-      font-size: 0.86rem;
-      color: #e4f3f6;
+      font-size: 0.84rem;
+      color: var(--ink-soft);
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
     }
 
-    .transit-callout strong { color: #fff; }
+    .transit-note strong { color: var(--ink); }
 
-    .perks-list {
+    .perks-ul {
       list-style: none;
       display: flex;
       flex-direction: column;
       gap: 9px;
     }
 
-    .perks-list li {
-      font-size: 0.89rem;
-      color: #d7e5ea;
-      padding-left: 22px;
+    .perks-ul li {
+      font-size: 0.88rem;
+      color: var(--ink-soft);
+      padding-left: 20px;
       position: relative;
     }
 
-    .perks-list li::before {
+    .perks-ul li::before {
       content: '✦';
       position: absolute;
       left: 0;
       top: 0;
-      color: var(--gold);
+      color: var(--coral);
       font-size: 0.85rem;
     }
 
-    /* Sea Excursions */
+    .perks-ul strong { color: var(--ink); }
+
+    /* SEA EXCURSIONS WITH PHOTOS */
     .sea-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
       margin-bottom: 20px;
     }
 
+    @media (max-width: 780px) {
+      .sea-grid { grid-template-columns: 1fr; }
+    }
+
     .sea-card {
-      background: var(--bg-card);
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 20px;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
     }
 
-    .sea-card h3 {
-      font-size: 1.1rem;
-      margin-bottom: 6px;
+    .sea-photo {
+      position: relative;
+      height: 210px;
+      overflow: hidden;
+      cursor: zoom-in;
+      background: #D9ECEB;
     }
 
-    .sea-card p {
-      font-size: 0.89rem;
-      color: var(--muted);
+    .sea-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
     }
 
-    .sea-price {
-      display: inline-block;
-      font-size: 0.83rem;
+    .sea-photo:hover img { transform: scale(1.04); }
+
+    .sea-price-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(15, 43, 52, 0.78);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      font-size: 0.76rem;
       font-weight: 700;
-      color: var(--teal);
-      background: var(--teal-soft);
-      padding: 5px 11px;
+      padding: 5px 12px;
       border-radius: 999px;
-      align-self: flex-start;
+    }
+
+    .sea-body {
+      padding: 18px 20px 20px;
+    }
+
+    .sea-body h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      margin-bottom: 7px;
+      color: var(--ink);
+    }
+
+    .sea-body p {
+      font-size: 0.89rem;
+      color: var(--ink-soft);
     }
 
     .sites-bar {
-      background: var(--surface-light);
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 18px 20px;
+      border-radius: 20px;
+      padding: 18px 22px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 14px;
+      box-shadow: var(--shadow-sm);
     }
 
     .sites-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 8px;
     }
 
     .site-chip {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      background: rgba(255,255,255,0.08);
-      color: #fff;
+      gap: 5px;
+      background: var(--bg);
+      color: var(--ink);
       text-decoration: none;
-      font-size: 0.85rem;
-      font-weight: 600;
+      font-size: 0.83rem;
+      font-weight: 700;
       padding: 8px 14px;
       border-radius: 999px;
-      border: 1px solid rgba(255,255,255,0.14);
-      transition: all 0.2s ease;
+      border: 1px solid var(--border-strong);
+      transition: all 0.18s ease;
     }
 
     .site-chip:hover {
-      background: var(--accent);
-      border-color: var(--accent);
+      background: var(--coral);
+      color: #fff;
+      border-color: var(--coral);
     }
 
-    /* Daily Itinerary + Filter Tabs */
+    /* 14-DAY PHOTO TIMELINE */
     .filter-tabs {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }
 
     .tab-btn {
-      background: var(--bg-card);
-      color: var(--muted);
-      border: 1px solid var(--border);
-      padding: 8px 16px;
+      background: var(--card);
+      color: var(--ink-soft);
+      border: 1px solid var(--border-strong);
+      padding: 9px 16px;
       border-radius: 999px;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 700;
       cursor: pointer;
-      transition: all 0.2s ease;
       font-family: inherit;
+      transition: all 0.18s ease;
     }
 
     .tab-btn.active, .tab-btn:hover {
-      background: var(--accent);
+      background: var(--ink);
       color: #fff;
-      border-color: var(--accent);
+      border-color: var(--ink);
     }
 
-    .days-list {
+    .days-grid {
       display: flex;
       flex-direction: column;
-      gap: 12px;
-    }
-
-    .day-item {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 18px 20px;
-      display: grid;
-      grid-template-columns: 165px 1fr;
       gap: 16px;
-      transition: transform 0.15s ease, background 0.15s ease;
     }
 
-    .day-item:hover {
-      background: var(--bg-card-hover);
+    .day-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
     }
 
-    @media (max-width: 660px) {
-      .day-item { grid-template-columns: 1fr; gap: 6px; }
+    .day-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
     }
 
-    .day-date .d-num {
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
-      font-weight: 800;
+    .day-thumb {
+      position: relative;
+      min-height: 185px;
+      overflow: hidden;
+      cursor: zoom-in;
+      background: #E4EDE9;
     }
 
-    .day-date .d-cal {
-      font-size: 1.02rem;
-      font-weight: 800;
+    .day-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .day-thumb:hover img { transform: scale(1.04); }
+
+    .day-pill {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(15, 43, 52, 0.80);
+      backdrop-filter: blur(8px);
       color: #fff;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: 999px;
+      letter-spacing: 0.03em;
     }
 
-    .day-date .d-loc {
-      display: inline-block;
-      margin-top: 4px;
-      font-size: 0.75rem;
+    .day-body {
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .day-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .day-cal {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: var(--coral);
+    }
+
+    .day-loc {
+      font-size: 0.74rem;
+      font-weight: 700;
       color: var(--teal);
       background: var(--teal-soft);
-      padding: 2px 9px;
+      padding: 3px 10px;
       border-radius: 999px;
-      font-weight: 600;
     }
 
-    .day-content h4 {
-      font-size: 1.05rem;
-      margin-bottom: 5px;
-      color: #fff;
+    .day-body h4 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.28;
     }
 
-    .day-content p {
+    .day-body p {
       font-size: 0.9rem;
-      color: #cbdde3;
+      color: var(--ink-soft);
     }
 
-    /* Budget Summary */
+    .day-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+
+    .d-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--ink-soft);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    @media (max-width: 760px) {
+      .day-card { grid-template-columns: 1fr; }
+      .day-thumb { height: 205px; }
+      .day-body { padding: 16px 18px 18px; }
+    }
+
+    /* BUDGET */
     .budget-card {
-      background: linear-gradient(145deg, #132c36, #0b1a21);
-      border: 1px solid rgba(45, 212, 191, 0.28);
-      border-radius: 26px;
-      padding: 28px;
-      box-shadow: var(--shadow);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: 30px;
+      box-shadow: var(--shadow-md);
+    }
+
+    @media (max-width: 640px) {
+      .budget-card { padding: 20px; }
     }
 
     .budget-table {
       width: 100%;
       border-collapse: collapse;
-      margin: 16px 0 22px;
+      margin: 18px 0 22px;
     }
 
     .budget-table th, .budget-table td {
       text-align: left;
       padding: 13px 10px;
       border-bottom: 1px solid var(--border);
-      font-size: 0.93rem;
+      font-size: 0.92rem;
     }
 
     .budget-table th {
       color: var(--muted);
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
     }
 
     .budget-table td.amt {
       text-align: right;
-      font-weight: 700;
+      font-weight: 800;
       white-space: nowrap;
+      color: var(--ink);
     }
 
-    .budget-total-row {
+    .budget-table tr.sub-row td {
+      background: var(--teal-soft);
+      font-weight: 700;
+    }
+
+    .budget-total-banner {
+      background: linear-gradient(135deg, #0F2B34 0%, #154552 100%);
+      color: #fff;
+      border-radius: 22px;
+      padding: 24px 26px;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 16px;
-      background: rgba(255, 126, 71, 0.12);
-      border: 1px solid rgba(255, 126, 71, 0.35);
-      padding: 20px 22px;
-      border-radius: 18px;
+      gap: 18px;
     }
 
-    .budget-total-row .sum-main {
-      font-size: clamp(1.5rem, 3.5vw, 2.1rem);
+    .budget-total-banner .sum-main {
+      font-size: clamp(1.6rem, 3.6vw, 2.25rem);
       font-weight: 800;
-      color: #fff;
+      line-height: 1.15;
     }
 
-    .budget-total-row .sum-pp {
-      font-size: 0.95rem;
-      color: var(--gold);
+    .budget-total-banner .sum-sub {
+      font-size: 0.86rem;
+      color: #D2E6EA;
+      margin-top: 4px;
+    }
+
+    .budget-total-banner .sum-pill {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 12px 18px;
+      border-radius: 16px;
+      text-align: right;
+    }
+
+    .budget-total-banner .sum-pill strong {
+      display: block;
+      font-size: 1.12rem;
+      color: #FCD34D;
+    }
+
+    .budget-total-banner .sum-pill span {
+      font-size: 0.8rem;
+      color: #D2E6EA;
+    }
+
+    .onsite-note {
+      margin-top: 16px;
+      padding: 14px 18px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      font-size: 0.87rem;
+      color: var(--ink-soft);
+    }
+
+    /* FINAL CTA */
+    .cta-card {
+      background: linear-gradient(135deg, #FFF0E8 0%, #FEF6E4 100%);
+      border: 1px solid rgba(224, 90, 43, 0.24);
+      border-radius: 28px;
+      padding: 32px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cta-card h2 {
+      margin-bottom: 10px;
+    }
+
+    .cta-card .cta-sub {
+      color: var(--ink-soft);
+      max-width: 660px;
+      margin: 0 auto 24px;
+      font-size: 0.96rem;
+    }
+
+    .steps-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      text-align: left;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 740px) {
+      .steps-3 { grid-template-columns: 1fr; }
+      .cta-card { padding: 24px 18px; }
+    }
+
+    .step-mini {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px 18px;
+    }
+
+    .step-mini .s-n {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      color: var(--coral);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 5px;
+    }
+
+    .step-mini strong {
+      display: block;
+      font-size: 0.96rem;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .step-mini p {
+      font-size: 0.84rem;
+      color: var(--ink-soft);
+    }
+
+    .urgency-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff;
+      border: 1px solid rgba(224, 90, 43, 0.28);
+      color: var(--coral-dark);
+      font-size: 0.85rem;
       font-weight: 700;
+      padding: 10px 18px;
+      border-radius: 999px;
     }
 
     footer {
       text-align: center;
-      padding: 36px 20px 54px;
+      padding: 28px 20px 52px;
       color: var(--muted);
       font-size: 0.85rem;
     }
+
+    /* LIGHTBOX */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(7, 20, 25, 0.92);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lb-inner {
+      position: relative;
+      max-width: 1060px;
+      max-height: 88vh;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lb-inner img {
+      max-width: 100%;
+      max-height: 78vh;
+      border-radius: 16px;
+      object-fit: contain;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+    }
+
+    .lb-cap {
+      color: #E7F2F4;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .lb-close, .lb-prev, .lb-next {
+      position: fixed;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #fff;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      font-size: 1.3rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.18s ease;
+    }
+
+    .lb-close:hover, .lb-prev:hover, .lb-next:hover { background: var(--coral); }
+    .lb-close { top: 20px; right: 20px; }
+    .lb-prev { left: 18px; top: 50%; transform: translateY(-50%); }
+    .lb-next { right: 18px; top: 50%; transform: translateY(-50%); }
   </style>
 </head>
 <body>
 
   <nav class="topnav">
     <div class="topnav-inner">
-      <div class="brand"><span class="brand-dot"></span> Таиланд · Февраль 2027</div>
+      <div class="brand"><span class="brand-dot"></span> Таиланд · 13–28 фев 2027</div>
       <div class="nav-links">
-        <a href="#route">Маршрут</a>
-        <a href="#hotels">4 отеля и фишки</a>
+        <a href="#why">Почему этот трип</a>
+        <a href="#hotels">4 отеля с фото</a>
         <a href="#sea">Море и острова</a>
-        <a href="#plan">План по дням</a>
-        <a href="#budget">Бюджет</a>
+        <a href="#plan">14 дней</a>
+        <a href="#budget" class="nav-cta">Бюджет</a>
       </div>
     </div>
   </nav>
 
+  <!-- HERO -->
   <header class="hero">
     <div class="container">
       <div class="hero-card">
-        <div class="hero-media">
-          <span class="hero-badge-top">13 – 28 февраля 2027 · Пик сухого сезона ☀️</span>
-          <img src="hero.jpg" alt="Паша, Карина, Саша и Лера едут в Таиланд!" />
+        <div class="hero-photo-wrap" data-lb="hero.jpg" data-cap="Паша, Карина, Саша и Лера — Таиланд, февраль 2027!">
+          <div class="hero-top-chips">
+            <span class="glass-chip">☀️ 13 – 28 февраля 2027 · Пик сухого сезона</span>
+            <span class="glass-chip coral">🗓️ Ровно 2 недели отпуска</span>
+          </div>
+          <img src="hero.jpg?v=2" alt="Саша, Лера, Карина и Паша на катамаране в Таиланде" />
         </div>
-        <div class="hero-body">
-          <div class="eyebrow">🌴 Приглашение в большое путешествие</div>
-          <h1>Саша и Лера, погнали с нами в <span>Таиланд!</span></h1>
-          <p class="hero-lead">
-            Мы собрали продуманный до мелочей маршрут на 2 недели без пакетной суеты и толп: 
-            футуристичный Бангкок, морские круизы на необитаемые острова под парусом, 
-            белоснежный остров-нацпарк Ко Самет и финальный релакс на первой линии в новейшем курорте The Standard.
-          </p>
-          <div class="hero-pills">
-            <div class="stat-pill">
-              <div class="label">Даты поездки</div>
-              <div class="value">13.02 → 28.02.2027</div>
-              <div class="sub">13 ночей + полный день у моря</div>
+
+        <div class="hero-content">
+          <div class="hero-intro">
+            <div>
+              <div class="eyebrow">🌴 Готовый маршрут для нашей четвёрки</div>
+              <h1>Саша и Лера, погнали в <span>Таиланд!</span></h1>
+              <p class="hero-lead">
+                Комфортный перелёт <strong>Emirates</strong>, 4 свежих инстаграм-отеля с ежедневными завтраками, 
+                футуристичный Бангкок, парусный катамаран на необитаемые острова, белый песок Ко Самета 
+                и 4 ночи на 1-й линии в новейшем флагмане <strong>The Standard (Hyatt, 2025)</strong>.
+              </p>
             </div>
-            <div class="stat-pill">
-              <div class="label">Перелёт</div>
-              <div class="value">Emirates ✈️</div>
-              <div class="sub">С багажом 25–30 кг, 1 стыковка в Дубае</div>
+            <div class="hero-total-callout">
+              <div class="t-label">Перелёт + все 4 отеля за пару</div>
+              <div class="t-val">~260 042 ₽ <span style="font-size:0.85rem;font-weight:600;color:#FCD34D;">нетто</span></div>
+              <div class="t-sub">271 475 ₽ к оплате до кэшбэка Т-Банка · 13 из 13 ночей с завтраками</div>
             </div>
-            <div class="stat-pill">
-              <div class="label">Отели (все с завтраками)</div>
-              <div class="value">~8 318 ₽ / ночь</div>
-              <div class="sub">Средняя за номер на двоих (108 140 ₽ за 13 н.)</div>
+          </div>
+
+          <!-- MANDATORY KEY PARAMETERS IN HEADER -->
+          <div class="hero-params">
+            <div class="param-box flight-out">
+              <div class="p-tag teal">✈️ Перелёт ТУДА · Emirates</div>
+              <div class="p-main">Сб, 13.02 · 21:45 Москва (DME) → Вс, 14.02 · 20:10 Бангкок (BKK)</div>
+              <div class="p-sub">1 комфортная стыковка в Дубае (DXB) · багаж 25 кг и горячее питание включены</div>
             </div>
-            <div class="stat-pill">
-              <div class="label">Весь бюджет (билеты + отели)</div>
-              <div class="value">~260 000 ₽ / пара</div>
-              <div class="sub">~130 000 ₽ на человека «под ключ»</div>
+
+            <div class="param-box flight-back">
+              <div class="p-tag coral">🛬 Перелёт ОБРАТНО · Emirates</div>
+              <div class="p-main">Вс, 28.02 · 02:00 Бангкок (BKK) → Вс, 28.02 · 14:35 Москва (DME)</div>
+              <div class="p-sub">Короткая стыковка в Дубае 2 ч 40 мин (05:55–08:35) · в воскресенье днём уже дома!</div>
+            </div>
+
+            <div class="param-box cost-flight">
+              <div class="p-tag gold">🎫 Стоимость авиабилетов (за пару туда-обратно)</div>
+              <div class="p-main"><span class="big-num">163 335 ₽</span> <span style="font-size:0.9rem;color:var(--teal);font-weight:700;">→ ~151 902 ₽ с кэшбэком Т-Банка</span></div>
+              <div class="p-sub">Купибилет через Т-Путешествия (кэшбэк 11 433 ₽ при оплате картой, багаж 25 кг). Прямо в Т-Путешествиях с 30 кг: 181 568 ₽ (−12 709 ₽ кэшбэк).</div>
+            </div>
+
+            <div class="param-box cost-hotels">
+              <div class="p-tag teal">🏨 Стоимость всех 4 отелей (за пару, 13 ночей)</div>
+              <div class="p-main"><span class="accent-num">108 140 ₽</span> <span class="breakfast-pill">🍳 13 из 13 ночей с завтраками</span></div>
+              <div class="p-sub">В среднем <strong>8 318 ₽ / ночь</strong> за номер на двоих со всеми налогами · рейтинг 9.3–9.4/10 · 3 из 4 отелей с бесплатной отменой (бронь через мой Trip.com Diamond по этой же цене).</div>
             </div>
           </div>
         </div>
@@ -859,215 +1324,282 @@
 
   <main class="container">
 
-    <!-- ROUTE & FLIGHT -->
-    <section id="route">
+    <!-- WHY THIS TRIP (4 SELLING DRIVERS) -->
+    <section id="why">
       <div class="section-head">
-        <div class="section-tag">Логика путешествия</div>
-        <h2>4 локации в одном трипе — по нарастающей</h2>
+        <div class="section-kicker">Почему это лучший формат</div>
+        <h2>Четыре причины, почему этот трип бьёт любой тур</h2>
         <p class="section-desc">
-          Маршрут специально выстроен вокруг тайских длинных выходных (Makha Bucha 20–22 февраля): 
-          пока местные едут на острова в выходные, мы уходим на катамаране в открытое море и чиллим в спа, а на Ко Самет заезжаем в понедельник, когда остров пустеет.
+          Вместо усталого чартера и одной гостиницы на две недели мы собрали живой сценарий по нарастающей — и уложились ровно в 2 недели отпуска (вылет в субботу вечером, возврат в воскресенье днём).
         </p>
       </div>
 
-      <div class="route-grid" style="margin-bottom: 22px;">
-        <div class="route-step">
-          <div class="step-num">1</div>
-          <div class="dates">14 – 17 февраля · 3 ночи</div>
-          <h3>Бангкок</h3>
-          <p>Древние храмы и река Чао Прайя, крытый рынок в ICONSIAM, вараны в парке Люмпини, Чайнатаун и закат на небоскрёбе 314 м.</p>
+      <div class="drivers-grid">
+        <div class="driver-card">
+          <div class="driver-icon c1">✈️</div>
+          <h3>Комфортный Emirates</h3>
+          <p>Не тесный чартер, а лучший сервис мира: широкие кресла, кино, питание, 25–30 кг багажа и короткая обратная пересадка в Дубае 2 ч 40 мин.</p>
         </div>
-        <div class="route-step">
-          <div class="step-num">2</div>
-          <div class="dates">17 – 22 февраля · 5 ночей</div>
-          <h3>Паттайя (городская база)</h3>
-          <p>Песчаный пляж на крыше 24-го этажа, выезды на Ко Лан, Военный пляж «Голубая лагуна», Храм Истины и парусный катамаран на Ко Пай.</p>
+        <div class="driver-card">
+          <div class="driver-icon c2">📸</div>
+          <h3>Топ инстаграм-отели</h3>
+          <p>Руфтоп-бассейн в Силоме, песчаный пляж на 24-м этаже Arbour, оранжевый бассейн над морем на Самете и новейший бич-клаб The Standard (Hyatt, 2025).</p>
         </div>
-        <div class="route-step">
-          <div class="step-num">3</div>
-          <div class="dates">22 – 23 февраля · 1 ночь (2 дня)</div>
-          <h3>Остров Ко Самет</h3>
-          <p>Нацпарк с мучнистым белым песком налегке с рюкзаками, свой кораблик отеля, оранжевый бассейн над водой и огненное шоу на пляже.</p>
+        <div class="driver-card">
+          <div class="driver-icon c3">🌆</div>
+          <h3>Разнообразный контент</h3>
+          <p>Храмы и лодки Бангкока, стеклянный пол на 314 м, японский онсэн-спа, ночной рынок, ужин на сваях в рыбацкой деревне и 4 дня курортного чилла.</p>
         </div>
-        <div class="route-step">
-          <div class="step-num">4</div>
-          <div class="dates">23 – 27 февраля · 4 ночи + день</div>
-          <h3>На-Джомтьен (1-я линия)</h3>
-          <p>Чистый курортный релакс в новом флагмане Hyatt 2025 года, бич-клаб на песке, Изумрудный остров Ко Кхам и прямой выезд в аэропорт.</p>
+        <div class="driver-card">
+          <div class="driver-icon c4">🏝️</div>
+          <h3>Острова и открытое море</h3>
+          <p>Никаких зоопарков и аквапарков — только Ко Лан, Военный пляж ВМФ, парусный катамаран на Ко Пай + Ко Рин, Ко Самет и Изумрудный Ко Кхам / Nemo Island.</p>
         </div>
       </div>
 
-      <div class="flight-box">
-        <div class="flight-legs">
-          <div class="leg">
-            <span class="leg-tag">ТУДА · Сб 13.02</span>
-            <span class="leg-time">21:45 Москва (DME) → 20:10 Бангкок (14.02)</span>
-            <div class="leg-meta">Emirates · комфортная пересадка в Дубае (DXB) · багаж и горячее питание включены</div>
-          </div>
-          <div class="leg">
-            <span class="leg-tag">ОБРАТНО · Вс 28.02</span>
-            <span class="leg-time">02:00 Бангкок (BKK) → 14:35 Москва (DME)</span>
-            <div class="leg-meta">Emirates · короткая пересадка в Дубае 2 ч 40 мин (05:55–08:35) · выезд из отеля 27.02 в 21:00, в воскресенье днём уже дома!</div>
-          </div>
+      <div class="route-strip">
+        <div class="route-step">
+          <div class="r-num">Этап 1 · 14–17 фев (3 н.)</div>
+          <h3>Бангкок</h3>
+          <p>Ват Пхо, Ват Арун, ICONSIAM, вараны в парке Люмпини, Чайнатаун и закат на Mahanakhon 314 м.</p>
         </div>
-        <div class="flight-price-panel">
-          <div style="font-size:0.78rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--muted); margin-bottom:4px;">Билеты на двоих туда-обратно</div>
-          <div class="big">~151 900 ₽ <span style="font-size:0.9rem; font-weight:600; color:var(--teal);">с кэшбэком</span></div>
-          <div class="note">Цена на Купибилете через Т-Путешествия: <strong>163 335 ₽</strong> минус кэшбэк <strong>11 433 ₽</strong> при оплате картой (багаж 25 кг на каждого). Прямо внутри Т-Путешествий с багажом 30 кг — 181 568 ₽ (−12 709 ₽ кэшбэк).</div>
+        <div class="route-step">
+          <div class="r-num">Этап 2 · 17–22 фев (5 н.)</div>
+          <h3>Паттайя · Город и море</h3>
+          <p>Крыша 24 этажа, Ко Лан, Военный пляж, Храм Истины, катамаран на Ко Пай и японский онсэн.</p>
+        </div>
+        <div class="route-step">
+          <div class="r-num">Этап 3 · 22–23 фев (1 н. / 2 дня)</div>
+          <h3>Остров Ко Самет</h3>
+          <p>Побег налегке с рюкзаками, свой кораблик отеля, белый песок без толп и огненное шоу у воды.</p>
+        </div>
+        <div class="route-step">
+          <div class="r-num">Этап 4 · 23–27 фев (4 н. + день)</div>
+          <h3>На-Джомтьен · 1-я линия</h3>
+          <p>Новейший курорт Hyatt 2025 года на песке, бич-клаб Esmé, Изумрудный Ко Кхам и прямой выезд в BKK.</p>
         </div>
       </div>
     </section>
 
-    <!-- 4 HOTELS -->
+    <!-- 4 HOTELS WITH 3-PHOTO GALLERIES -->
     <section id="hotels">
       <div class="section-head">
-        <div class="section-tag">Где живём</div>
-        <h2>4 проверенных отеля: почему они + бесплатные фишки</h2>
+        <div class="section-kicker">Где живём · Нажмите на любое фото для увеличения</div>
+        <h2>4 инстаграм-отеля с реальными фото и завтраками</h2>
         <p class="section-desc">
-          Все цены проверены вживую на Trip.com за номер на двоих уже <strong>со всеми налогами, сборами и двумя завтраками</strong>. Никакого старого фонда — только свежие сетевые и дизайнерские отели с рейтингом 9.3–9.4/10.
+          Все <strong>13 из 13 ночей включают ежедневные завтраки на двоих</strong> и все налоги. Цены живые (Trip.com Diamond), в 3 из 4 отелей действует бесплатная отмена.
         </p>
       </div>
 
       <div class="hotels-stack">
 
-        <!-- Hotel 1 -->
+        <!-- HOTEL 1 -->
         <article class="hotel-card">
-          <div class="hotel-top">
-            <div>
-              <div class="hotel-meta-badges">
-                <span class="badge badge-teal">Сегмент 1 · Бангкок · 14–17.02 (3 ночи)</span>
-                <span class="badge badge-gold">★ 9.3 / 10 · Сеть Accor</span>
-                <span class="badge badge-orange">Бесплатная отмена до 11.02</span>
-              </div>
-              <div class="hotel-title">1. ibis Styles Bangkok Silom</div>
-              <div class="hotel-room">Номер: Standard Room (19 м²) · 2 завтрака включены · Руфтоп-бассейн</div>
+          <div class="hotel-gallery">
+            <div class="gallery-shot main-shot" data-lb="img/h1-ibis-pool.webp" data-cap="ibis Styles Bangkok Silom — руфтоп-бассейн с видом на центр Бангкока">
+              <img src="img/h1-ibis-pool.webp" alt="ibis Styles Bangkok Silom руфтоп бассейн" loading="lazy" />
+              <span class="shot-caption">Руфтоп-бассейн на крыше</span>
             </div>
-            <div class="hotel-price-box">
-              <div class="per-night">~6 348 ₽ <small>/ ночь за номер</small></div>
-              <div class="total-stay">Итого за 3 ночи на двоих: <strong>19 044 ₽</strong></div>
+            <div class="gallery-shot" data-lb="img/h1-ibis-bar.webp" data-cap="ibis Styles Bangkok Silom — руфтоп-бар BOHO и вечерний Силом">
+              <img src="img/h1-ibis-bar.webp" alt="ibis Styles Bangkok Silom бар BOHO" loading="lazy" />
+              <span class="shot-caption">Руфтоп-бар BOHO</span>
+            </div>
+            <div class="gallery-shot" data-lb="img/h1-ibis-room.webp" data-cap="ibis Styles Bangkok Silom — современный номер Standard (19 м²)">
+              <img src="img/h1-ibis-room.webp" alt="ibis Styles Bangkok Silom номер Standard" loading="lazy" />
+              <span class="shot-caption">Свежий номер Standard (19 м²)</span>
             </div>
           </div>
-          <div class="hotel-cols">
-            <div class="why-box">
-              <div class="box-title">🎯 Почему выбрали именно его</div>
-              <p>В Бангкоке мы с утра до ночи исследуем город, поэтому переплачивать за огромные квадратные метры нет смысла — решают локация без пробок, свежесть и бассейн на крыше. Отель стоит в самом центре района Силом: обе ветки метро в 3–6 минутах пешком, вокруг лучший стритфуд, кафе и парк Люмпини.</p>
-              <div class="transit-callout">
-                <strong>🛬 Как добраться от аэропорта Суварнабхуми (BKK) до отеля:</strong><br>
-                • <strong>На такси</strong> (стойка Public Taxi 1 эт. / Bolt / Grab): <strong>35–45 минут</strong> по хайвею (вечером в воскресенье пробок нет), <strong>~350–450 бат (~900–1 150 ₽)</strong> за машину уже со всеми платными дорогами.<br>
-                • <strong>На метро</strong> (до 00:00, 1 пересадка): этаж B1 → аэроэкспресс <em>ARL</em> до <em>Makkasan</em> (23 мин, 35 бат) → переход на синюю ветку <em>MRT Phetchaburi → MRT Silom</em> (11 мин, 25 бат) → 6 мин пешком. Итого <strong>45–50 минут</strong> и <strong>60 бат (~155 ₽) с человека</strong>!
+          <div class="hotel-body">
+            <div class="hotel-header">
+              <div>
+                <div class="badges-row">
+                  <span class="badge b-teal">14–17 февраля · 3 ночи · Бангкок</span>
+                  <span class="badge b-gold">★ 9.3 / 10 · Сеть Accor</span>
+                  <span class="badge b-coral">Бесплатная отмена до 11.02</span>
+                </div>
+                <div class="hotel-name">1. ibis Styles Bangkok Silom</div>
+                <div class="hotel-room-line">Standard Room (19 м²) · 3 из 3 ночей с завтраками · 3 мин до BTS Sala Daeng и MRT Silom</div>
+              </div>
+              <div class="hotel-price-pill">
+                <div class="hp-total">19 044 ₽ <span style="font-size:0.82rem;font-weight:600;color:var(--ink-soft);">за пару</span></div>
+                <div class="hp-night">~6 348 ₽ / ночь за номер</div>
+                <div class="hp-bf">🍳 2 завтрака включены</div>
               </div>
             </div>
-            <div class="perks-box">
-              <div class="box-title">✨ Бесплатные фишки и лайфхаки</div>
-              <ul class="perks-list">
-                <li><strong>Бесплатный бассейн на крыше</strong> с видом на небоскрёбы Силома + бар <em>BOHO</em> с вечерними Happy Hours и бесплатный коворкинг в лобби.</li>
-                <li><strong>Секретный прохладный проход к BTS Sala Daeng:</strong> не идти по жаре вдоль улицы, а подняться на эскалаторе через кондиционируемый ТЦ <em>Silom Complex</em> прямо на станцию (3 минуты).</li>
-                <li><strong>Метро без касс и жетонов:</strong> на синей ветке MRT (ведёт к храмам и Чайнатауну) прикладывайте любую иностранную Visa/Mastercard прямо к турникету.</li>
-                <li><strong>Бесплатные гигантские вараны в 5 мин пешком:</strong> утром у озёр парка Люмпини прямо по газонам гуляют полутораметровые водные вараны.</li>
-              </ul>
+            <div class="hotel-cols">
+              <div class="info-panel why">
+                <h4>🎯 Почему выбрали именно его</h4>
+                <p>В Бангкоке мы с утра до ночи исследуем город, поэтому решают свежий дизайн, крыша с бассейном и идеальная транспортная точка. Обе главные ветки метро (BTS и MRT) в 3–6 минутах пешком — ноль пробок и парк Люмпини за углом.</p>
+                <div class="transit-note">
+                  <strong>🛬 Из аэропорта BKK до отеля (вечер 14.02):</strong><br>
+                  • <strong>Такси / Grab / Bolt:</strong> 35–45 мин по хайвею, <strong>~350–450 бат (~900–1 150 ₽)</strong> за машину.<br>
+                  • <strong>Метро ARL → MRT Silom:</strong> 45–50 мин, всего <strong>60 бат (~155 ₽) с чел.</strong>
+                </div>
+              </div>
+              <div class="info-panel perks">
+                <h4>✨ Бесплатные фишки и лайфхаки</h4>
+                <ul class="perks-ul">
+                  <li><strong>Бесплатный панорамный бассейн на крыше</strong> + стильный бар <em>BOHO</em> с вечерними Happy Hours и коворкинг в лобби.</li>
+                  <li><strong>Прохладный проход к BTS Sala Daeng:</strong> идём не по жаре, а на эскалаторе через кондиционируемый <em>Silom Complex</em> (3 мин).</li>
+                  <li><strong>Метро без очередей:</strong> на синей ветке MRT (храмы и Чайнатаун) прикладываем карту прямо к турникету.</li>
+                  <li><strong>Вараны в 5 минутах пешком:</strong> утром в парке Люмпини прямо у озера гуляют огромные водные вараны.</li>
+                </ul>
+              </div>
             </div>
           </div>
         </article>
 
-        <!-- Hotel 2 -->
+        <!-- HOTEL 2 -->
         <article class="hotel-card">
-          <div class="hotel-top">
-            <div>
-              <div class="hotel-meta-badges">
-                <span class="badge badge-teal">Сегмент 2 · Паттайя (город) · 17–22.02 (5 ночей)</span>
-                <span class="badge badge-gold">★ 9.4 / 10 · 5★ Резиденция</span>
-              </div>
-              <div class="hotel-title">2. Arbour Hotel and Residence Pattaya</div>
-              <div class="hotel-room">Номер: Premier King Room (35 м², высокий этаж, панорамные окна) · 2 завтрака включены</div>
+          <div class="hotel-gallery">
+            <div class="gallery-shot main-shot" data-lb="img/h2-arbour-pool.webp" data-cap="Arbour Hotel & Residence Pattaya — инфинити-бассейн и песчаный пляж на крыше 24-го этажа">
+              <img src="img/h2-arbour-pool.webp" alt="Arbour Hotel Pattaya бассейн на 24 этаже" loading="lazy" />
+              <span class="shot-caption">Инфинити-бассейн и пляж на 24 этаже</span>
             </div>
-            <div class="hotel-price-box">
-              <div class="per-night">~7 512 ₽ <small>/ ночь за номер</small></div>
-              <div class="total-stay">Итого за 5 ночей на двоих: <strong>37 558 ₽</strong></div>
+            <div class="gallery-shot" data-lb="img/h2-arbour-rest.webp" data-cap="Arbour Hotel & Residence Pattaya — панорамный ресторан Fundamental на 23-м этаже (завтраки)">
+              <img src="img/h2-arbour-rest.webp" alt="Arbour Hotel Pattaya ресторан Fundamental" loading="lazy" />
+              <span class="shot-caption">Завтраки Fundamental (23 этаж)</span>
+            </div>
+            <div class="gallery-shot" data-lb="img/h2-arbour-room.webp" data-cap="Arbour Hotel & Residence Pattaya — Premier King Room (35 м², ванна, стиралка и балкон)">
+              <img src="img/h2-arbour-room.webp" alt="Arbour Hotel Pattaya номер Premier King 35 м2" loading="lazy" />
+              <span class="shot-caption">Premier King (35 м²) со стиралкой и ванной</span>
             </div>
           </div>
-          <div class="hotel-cols">
-            <div class="why-box">
-              <div class="box-title">🎯 Почему выбрали именно его</div>
-              <p>Идеальная база на 5 дней для морских выездов на острова, вечерних прогулок и ресторанов. В отличие от обычных городских отелей, здесь просторные номера 35 м² с полным оснащением апартаментов и при этом сервис полноценной «пятёрки» с самой красивой песчаной крышей в Паттайе.</p>
-              <div class="transit-callout">
-                <strong>🚐 На чём и сколько едем из Бангкока в Паттайю (17.02):</strong><br>
-                Индивидуальный просторный минивэн <strong>Toyota Commuter</strong> «от двери до двери» по скоростной магистрали Motorway 7: в пути <strong>~2 – 2,5 часа</strong> (выезжаем в 11:00 без пробок — приезжаем прямо к заселению). Стоимость за весь минивэн целиком со всеми платными трассами: <strong>1 700 – 2 200 бат (~4 400 – 5 700 ₽)</strong> <em>(VIP-минивэн с капитанскими креслами — 2 400 – 2 700 бат)</em>.
+          <div class="hotel-body">
+            <div class="hotel-header">
+              <div>
+                <div class="badges-row">
+                  <span class="badge b-teal">17–22 февраля · 5 ночей · Паттайя (город)</span>
+                  <span class="badge b-gold">★ 9.4 / 10 · 5★ Резиденция · 2021</span>
+                  <span class="badge b-ink">Стиральная машина в номере</span>
+                </div>
+                <div class="hotel-name">2. Arbour Hotel and Residence Pattaya</div>
+                <div class="hotel-room-line">Premier King Room (35 м², высокий этаж) · 5 из 5 ночей с завтраками · Песчаная крыша 24 эт.</div>
+              </div>
+              <div class="hotel-price-pill">
+                <div class="hp-total">37 558 ₽ <span style="font-size:0.82rem;font-weight:600;color:var(--ink-soft);">за пару</span></div>
+                <div class="hp-night">~7 512 ₽ / ночь за номер</div>
+                <div class="hp-bf">🍳 2 завтрака включены</div>
               </div>
             </div>
-            <div class="perks-box">
-              <div class="box-title">✨ Бесплатные фишки и лайфхаки</div>
-              <ul class="perks-list">
-                <li><strong>Бесплатный шаттл отеля по расписанию</strong> до главных ТЦ <em>Terminal 21</em> и <em>Central Festival</em> (запись на ресепшене).</li>
-                <li><strong>Песчаный пляж и инфинити-бассейн на крыше 24-го этажа</strong> + <strong>бесплатная сауна</strong> и панорамный фитнес-зал.</li>
-                <li><strong>Своя стиральная машина, сушилка, мини-кухня и ванна с «умным» матовым стеклом</strong> прямо в номере: пакетик геля за 20 бат в 7-Eleven позволяет освежить весь гардероб в середине поездки и лететь из Москвы налегке!</li>
-                <li><strong>Панорамный завтрак на 23-м этаже (Fundamental)</strong> со спешелти-кофе и видом на весь залив обходится в тарифе всего ~350 ₽ с человека в день.</li>
-              </ul>
+            <div class="hotel-cols">
+              <div class="info-panel why">
+                <h4>🎯 Почему выбрали именно его</h4>
+                <p>В активные 5 дней мы ездим на острова, в рестораны и по окрестностям — переплачивать за 1-ю линию в центре нет смысла. Вместо этого берём стильную 5★ резиденцию с огромным номером 35 м², лучшим завтраком на 23-м этаже и культовой песчаной крышей.</p>
+                <div class="transit-note">
+                  <strong>🚐 Переезд Бангкок → Паттайя (ср, 17.02 в 11:00):</strong><br>
+                  Индивидуальный минивэн <strong>Toyota Commuter</strong> «от двери до двери» по хайвею: <strong>2–2,5 часа</strong>, <strong>1 700–2 200 бат (~4 400–5 700 ₽)</strong> за весь минивэн целиком на четверых!
+                </div>
+              </div>
+              <div class="info-panel perks">
+                <h4>✨ Бесплатные фишки и лайфхаки</h4>
+                <ul class="perks-ul">
+                  <li><strong>Настоящий песчаный пляж и инфинити-бассейн на 24-м этаже</strong> + <strong>бесплатная сауна</strong> и панорамный фитнес-зал.</li>
+                  <li><strong>Своя стиральная машина с сушкой, мини-кухня и ванна с «умным» стеклом</strong> в номере — освежаем вещи в середине отпуска и не тащим чемодан одежды.</li>
+                  <li><strong>Бесплатный шаттл отеля</strong> по расписанию до главных ТЦ <em>Terminal 21</em> и <em>Central Festival</em>.</li>
+                  <li><strong>Завтрак в ресторане Fundamental (23 этаж)</strong> с панорамой залива и спешелти-кофе уже включён в цену!</li>
+                </ul>
+              </div>
             </div>
           </div>
         </article>
 
-        <!-- Hotel 3 -->
+        <!-- HOTEL 3 -->
         <article class="hotel-card">
-          <div class="hotel-top">
-            <div>
-              <div class="hotel-meta-badges">
-                <span class="badge badge-teal">Сегмент 3 · Остров Ко Самет · 22–23.02 (1 ночь / 2 дня)</span>
-                <span class="badge badge-gold">★ 9.3 / 10 · Сеть Samed Resorts · Реновация 2024</span>
-                <span class="badge badge-orange">Бесплатная отмена до 22.01</span>
-              </div>
-              <div class="hotel-title">3. Baan Ploy Sea (Koh Samet)</div>
-              <div class="hotel-room">Номер: Jungle Deluxe (32 м²) · 2 завтрака + кораблик-шаттл · Пляж Ао Кланг</div>
+          <div class="hotel-gallery">
+            <div class="gallery-shot main-shot" data-lb="img/h3-baan-pool.webp" data-cap="Baan Ploy Sea (Ко Самет) — знаменитый оранжевый бассейн прямо над морем">
+              <img src="img/h3-baan-pool.webp" alt="Baan Ploy Sea оранжевый бассейн на Ко Самете" loading="lazy" />
+              <span class="shot-caption">Знаменитый оранжевый бассейн над морем</span>
             </div>
-            <div class="hotel-price-box">
-              <div class="per-night">10 994 ₽ <small>/ ночь за номер</small></div>
-              <div class="total-stay">Итого за 1 ночь на двоих: <strong>10 994 ₽</strong></div>
+            <div class="gallery-shot" data-lb="img/h3-baan-beach.webp" data-cap="Baan Ploy Sea — пляжный ресторан на берегу бухты Ао Кланг">
+              <img src="img/h3-baan-beach.webp" alt="Baan Ploy Sea ресторан на пляже Ао Кланг" loading="lazy" />
+              <span class="shot-caption">Ресторан и пляж бухты Ао Кланг</span>
+            </div>
+            <div class="gallery-shot" data-lb="img/h3-baan-room.webp" data-cap="Baan Ploy Sea — обновлённый дизайнерский номер (реновация 2024)">
+              <img src="img/h3-baan-room.webp" alt="Baan Ploy Sea обновлённый номер" loading="lazy" />
+              <span class="shot-caption">Свежий номер (реновация 2024)</span>
             </div>
           </div>
-          <div class="hotel-cols">
-            <div class="why-box">
-              <div class="box-title">🎯 Почему выбрали именно его</div>
-              <p>В часе езды от Паттайи находится заповедный остров-нацпарк Ко Самет с хрустящим белым песком и бирюзовой водой. Мы заезжаем туда в понедельник 22.02 ровно в тот момент, когда жители Бангкока после выходных разъезжаются по домам. <em>Baan Ploy Sea</em> входит в главную сеть острова <strong>Samed Resorts</strong> — никаких очередей на общественные паромы.</p>
+          <div class="hotel-body">
+            <div class="hotel-header">
+              <div>
+                <div class="badges-row">
+                  <span class="badge b-teal">22–23 февраля · 1 ночь (2 дня) · Ко Самет</span>
+                  <span class="badge b-gold">★ 9.3 / 10 · Samed Resorts · Реновация 2024</span>
+                  <span class="badge b-coral">Бесплатная отмена до 22.01</span>
+                </div>
+                <div class="hotel-name">3. Baan Ploy Sea (Koh Samet)</div>
+                <div class="hotel-room-line">Jungle Deluxe (32 м²) · 1 из 1 ночи с завтраками + бесплатный кораблик-шаттл</div>
+              </div>
+              <div class="hotel-price-pill">
+                <div class="hp-total">10 994 ₽ <span style="font-size:0.82rem;font-weight:600;color:var(--ink-soft);">за пару</span></div>
+                <div class="hp-night">10 994 ₽ / ночь (+ лодка)</div>
+                <div class="hp-bf">🍳 2 завтрака + шаттл-лодка</div>
+              </div>
             </div>
-            <div class="perks-box">
-              <div class="box-title">✨ Бесплатные фишки и лайфхаки</div>
-              <ul class="perks-list">
-                <li><strong>Бесплатный фирменный кораблик туда и обратно</strong> с закрытого лаунж-пирса <em>Ao Prao Pier</em> в Бан Пхе: плывём туда рейсом <strong>13:30</strong>, обратно на следующий день в <strong>15:00</strong> — получаем почти 2 полных дня на острове по цене 1 ночи!</li>
-                <li><strong>Лайфхак «на остров без чемоданов»:</strong> утром 22.02 по пути на пирс заезжаем на 5 минут в наш следующий отель <em>The Standard</em> (он прямо по трассе!), бесплатно сдаём чемоданы в камеру хранения и плывём с лёгкими рюкзаками.</li>
-                <li>Знаменитый оранжевый бассейн прямо над морем, каяки, а вечером за 10 мин доезжаем до пляжа Сай Кео на ужин на песке и бесплатное <strong>огненное шоу (fire show)</strong> у воды <em>(вход в нацпарк — 200 бат/чел наличными)</em>.</li>
-              </ul>
+            <div class="hotel-cols">
+              <div class="info-panel why">
+                <h4>🎯 Почему выбрали именно его</h4>
+                <p>Заповедный остров-нацпарк с хрустящим белым песком всего в часе от Паттайи. Мы заезжаем ровно в понедельник 22.02, когда местные после выходных уезжают — остров пустеет! <em>Baan Ploy Sea</em> входит в главную сеть острова <strong>Samed Resorts</strong>: свой лаунж-пирс и никакой суеты с общественными паромами.</p>
+              </div>
+              <div class="info-panel perks">
+                <h4>✨ Бесплатные фишки и лайфхаки</h4>
+                <ul class="perks-ul">
+                  <li><strong>Бесплатный фирменный кораблик туда-обратно</strong> с частного пирса <em>Ao Prao Pier</em>: плывём туда 22.02 в <strong>13:30</strong>, обратно 23.02 в <strong>15:00</strong> — получаем почти 2 полных дня по цене 1 ночи!</li>
+                  <li><strong>Лайфхак «без чемоданов»:</strong> утром 22.02 по пути на пирс завозим чемоданы в камеру хранения <em>The Standard</em> (он прямо по трассе!) и плывём на остров налегке с рюкзаками.</li>
+                  <li>Оранжевый бассейн над морем, каяки и вечером 10 мин до пляжа Сай Кео на ужин на песке и бесплатное <strong>огненное шоу</strong> у воды.</li>
+                </ul>
+              </div>
             </div>
           </div>
         </article>
 
-        <!-- Hotel 4 -->
+        <!-- HOTEL 4 -->
         <article class="hotel-card">
-          <div class="hotel-top">
-            <div>
-              <div class="hotel-meta-badges">
-                <span class="badge badge-teal">Сегмент 4 · На-Джомтьен, 1-я линия · 23–27.02 (4 ночи)</span>
-                <span class="badge badge-gold">★ 9.3 / 10 · Сеть Hyatt · Открыт в 2025</span>
-                <span class="badge badge-orange">Бесплатная отмена до 06.02</span>
-              </div>
-              <div class="hotel-title">4. The Standard, Pattaya Na Jomtien</div>
-              <div class="hotel-room">Номер: Standard King Room (42 м², балкон, сад) · 2 завтрака включены · 1-я линия моря</div>
+          <div class="hotel-gallery">
+            <div class="gallery-shot main-shot" data-lb="img/h4-standard-esme.webp" data-cap="The Standard, Pattaya Na Jomtien (2025) — пляжный клуб Esmé и ретро-бассейн на 1-й линии">
+              <img src="img/h4-standard-esme.webp" alt="The Standard Pattaya Na Jomtien пляжный клуб Esmé" loading="lazy" />
+              <span class="shot-caption">Бич-клаб Esmé и бассейн на 1-й линии</span>
             </div>
-            <div class="hotel-price-box">
-              <div class="per-night">~10 136 ₽ <small>/ ночь за номер</small></div>
-              <div class="total-stay">Итого за 4 ночи на двоих: <strong>40 544 ₽</strong></div>
+            <div class="gallery-shot" data-lb="img/h4-standard-mmhmmm.webp" data-cap="The Standard, Pattaya Na Jomtien — взрослый бассейн Mmhmmm (18+) с видом на море">
+              <img src="img/h4-standard-mmhmmm.webp" alt="The Standard Pattaya бассейн Mmhmmm" loading="lazy" />
+              <span class="shot-caption">Взрослый бассейн Mmhmmm (18+)</span>
+            </div>
+            <div class="gallery-shot" data-lb="img/h4-standard-room.webp" data-cap="The Standard, Pattaya Na Jomtien — дизайнерский номер Standard King (42 м²) с балконом">
+              <img src="img/h4-standard-room.webp" alt="The Standard Pattaya номер Standard King 42 м2" loading="lazy" />
+              <span class="shot-caption">Номер Standard King (42 м²) с балконом</span>
             </div>
           </div>
-          <div class="hotel-cols">
-            <div class="why-box">
-              <div class="box-title">🎯 Почему выбрали именно его</div>
-              <p>Гранд-финал отпуска на тихой зелёной первой линии к югу от Паттайи. Это новейший флагманский курорт культового бренда <strong>The Standard (Hyatt)</strong>, открытый в 2025 году: эстетика ретро-60-х, огромные номера 42 м² с балконами и настраиваемым светом «рассвет/закат», невероятные кровати и свой стильный пляжный клуб прямо на песке.</p>
+          <div class="hotel-body">
+            <div class="hotel-header">
+              <div>
+                <div class="badges-row">
+                  <span class="badge b-teal">23–27 февраля · 4 ночи · На-Джомтьен, 1-я линия</span>
+                  <span class="badge b-gold">★ 9.3 / 10 · Сеть Hyatt · Открыт в 2025</span>
+                  <span class="badge b-coral">Бесплатная отмена до 06.02</span>
+                </div>
+                <div class="hotel-name">4. The Standard, Pattaya Na Jomtien</div>
+                <div class="hotel-room-line">Standard King Room (42 м², балкон) · 4 из 4 ночей с завтраками · Свой пляжный клуб</div>
+              </div>
+              <div class="hotel-price-pill">
+                <div class="hp-total">40 544 ₽ <span style="font-size:0.82rem;font-weight:600;color:var(--ink-soft);">за пару</span></div>
+                <div class="hp-night">~10 136 ₽ / ночь за номер</div>
+                <div class="hp-bf">🍳 2 завтрака включены</div>
+              </div>
             </div>
-            <div class="perks-box">
-              <div class="box-title">✨ Бесплатные фишки и лайфхаки</div>
-              <ul class="perks-list">
-                <li><strong>Ежедневные Happy Hours «1+1» (два коктейля по цене одного!)</strong> сразу в 3 зонах: у главного бассейна (<em>3 O'clock Splash</em>), во взрослом руфтоп-бассейне <strong>Mmhmmm (18+)</strong> и на закате в бич-клабе <strong>Esmé</strong> (<em>Sundown Sips</em>).</li>
-                <li>Пляжная станция <em>The Surf Shack</em> с SUP-досками и каяками, вечерние диджей-сеты у моря.</li>
-                <li><strong>Полный финальный день 27.02 бесплатно без покупки 14-й ночи:</strong> сдаём номер в 12:00 (попросив бесплатный late check-out до 14:00), оставляем вещи на ресепшене и свободно пользуемся пляжным клубом, бассейнами и душевыми до выезда в аэропорт в <strong>21:00</strong> (экономия ~10 000 ₽ с пары + прямая трасса в BKK мимо пробок!).</li>
-              </ul>
+            <div class="hotel-cols">
+              <div class="info-panel why">
+                <h4>🎯 Почему выбрали именно его</h4>
+                <p>Гранд-финал поездки на тихой зелёной 1-й линии моря. Это новейшая пляжная премьера культового бренда <strong>The Standard (Hyatt), открытая в 2025 году</strong>: солнечная ретро-эстетика 60-х, огромные номера 42 м², модный бич-клаб <em>Esmé</em> прямо на песке и прямой выезд в аэропорт BKK мимо пробок.</p>
+              </div>
+              <div class="info-panel perks">
+                <h4>✨ Бесплатные фишки и лайфхаки</h4>
+                <ul class="perks-ul">
+                  <li><strong>Ежедневные Happy Hours «1+1» (два коктейля по цене одного)</strong> сразу в 3 зонах: у главного бассейна, во взрослом <strong>Mmhmmm (18+)</strong> и на закате в бич-клабе <strong>Esmé</strong>.</li>
+                  <li>Пляжная хижина <em>The Surf Shack</em> с SUP-досками и каяками, диджей-сеты на закате.</li>
+                  <li><strong>Полный последний день 27.02 бесплатно без 14-й ночи:</strong> чекаут в 12:00 (просим late check-out до 14:00), вещи на ресепшен и до <strong>21:00</strong> пользуемся пляжем, бассейнами и душевыми перед выездом в аэропорт!</li>
+                </ul>
+              </div>
             </div>
           </div>
         </article>
@@ -1078,245 +1610,273 @@
     <!-- SEA EXCURSIONS -->
     <section id="sea">
       <div class="section-head">
-        <div class="section-tag">Фокус на море и острова</div>
-        <h2>Главные морские выезды маршрута</h2>
+        <div class="section-kicker">Море, рифы и необитаемые пляжи</div>
+        <h2>4 главных морских выезда поездки</h2>
         <p class="section-desc">
-          Никаких душных автобусов, зоопарков и аквапарков — только открытое бирюзовое море, необитаемые острова ВМФ, коралловые рифы и красивые пляжи.
+          Строго без аквапарков и зоопарков — максимум бирюзовой воды, открытого залива, снорклинга над кораллами и эстетичных яхт.
         </p>
       </div>
 
       <div class="sea-grid">
         <div class="sea-card">
-          <div>
-            <span class="sea-price">~3 100–3 300 бат/чел (или 1 800–2 600 бат)</span>
-            <h3 style="margin-top:10px;">⛵ Парусный катамаран на Ко Пай и риф Ко Рин</h3>
-            <p>Главное морское приключение: дальний необитаемый архипелаг ВМФ в открытом заливе, куда не ходят паромы. Большой катамаран <strong>Serenity Yachting</strong> (или <em>Dolce Vita</em>): дикий белый пляж Ко Пай, снорклинг над кораллами у Ко Рин, SUP-борды, каяки, горка с палубы, горячий обед BBQ/Том Ям и возвращение под парусом на закате.</p>
+          <div class="sea-photo" data-lb="img/day07-catamaran.jpg" data-cap="Парусный катамаран Serenity / Dolce Vita к необитаемым островам Ко Пай и Ко Рин">
+            <img src="img/day07-catamaran.jpg" alt="Парусный катамаран в Таиланде" loading="lazy" />
+            <span class="sea-price-tag">~3 100–3 300 бат/чел (или 1 800–2 600 бат)</span>
+          </div>
+          <div class="sea-body">
+            <h3>⛵ Парусный катамаран на Ко Пай и риф Ко Рин</h3>
+            <p>Главный морской хит: дальние необитаемые острова ВМФ в открытом море, куда не ходят паромы. Большой катамаран <strong>Serenity Yachting</strong> (или <em>Dolce Vita</em>): белый песок Ко Пай, кораллы Ко Рин, SUP, каяки, горка с палубы, горячий обед BBQ и закат под парусом.</p>
           </div>
         </div>
 
         <div class="sea-card">
-          <div>
-            <span class="sea-price">~1 500–1 900 бат/чел (или 600 бат билет ВМФ)</span>
-            <h3 style="margin-top:10px;">🏝️ «Изумрудный остров» Ко Кхам или снорклинг Nemo Island</h3>
-            <p>Заповедная акватория ВМФ в Саттахипе (всего 25 мин от нашего отеля <em>The Standard</em>!). На выбор: лимитированный белоснежный остров <strong>Ко Кхам</strong> с прозрачной мелкой лагуной и каяками либо катер <strong>Nemo Island</strong> к живым кораллам с рыбками-клоунами, где гиды бесплатно снимают вас под водой на GoPro и сверху на дрон.</p>
+          <div class="sea-photo" data-lb="img/day12-kohkham.jpg" data-cap="Заповедные рифы Саттахипа — Изумрудный остров Ко Кхам или снорклинг Nemo Island">
+            <img src="img/day12-kohkham.jpg" alt="Снорклинг на коралловом рифе в Таиланде" loading="lazy" />
+            <span class="sea-price-tag">~1 500–1 900 бат/чел (или 600 бат ВМФ)</span>
+          </div>
+          <div class="sea-body">
+            <h3>🐠 «Изумрудный остров» Ко Кхам или Nemo Island</h3>
+            <p>Всего 25 мин от <em>The Standard</em>! На выбор: лимитированный заповедный остров ВМФ <strong>Ко Кхам</strong> с мальдивской лагуной или катер <strong>Nemo Island</strong> к живым кораллам с рыбками-клоунами, где гиды бесплатно снимают нас под водой на GoPro и сверху на дрон.</p>
           </div>
         </div>
 
         <div class="sea-card">
-          <div>
-            <span class="sea-price">Паром 30 бат или спидбот 150–300 бат</span>
-            <h3 style="margin-top:10px;">🌊 Остров Ко Лан (бухты Tien и Ta Yai)</h3>
-            <p>Едем самостоятельно в четверг (в будний день без толп!): бирюзовая вода пляжа <strong>Tien Beach</strong> с прогулочным мостиком над морем и уютная скалистая бухта <strong>Ta Yai Beach</strong> на севере острова со свежими морепродуктами на берегу.</p>
+          <div class="sea-photo" data-lb="img/day05-kohlarn.jpg" data-cap="Остров Ко Лан — бирюзовые бухты Tien Beach и Ta Yai Beach в будний день">
+            <img src="img/day05-kohlarn.jpg" alt="Остров Ко Лан в Таиланде" loading="lazy" />
+            <span class="sea-price-tag">Паром 30 бат · Спидбот 150–300 бат</span>
+          </div>
+          <div class="sea-body">
+            <h3>🌊 Остров Ко Лан (бухты Tien и Ta Yai)</h3>
+            <p>Едем самостоятельно в четверг (в будний день без толп!): прозрачная вода пляжа <strong>Tien Beach</strong> с деревянным мостиком над морем и уединённая скалистая бухта <strong>Ta Yai Beach</strong> на севере острова со свежими морепродуктами у воды.</p>
           </div>
         </div>
 
         <div class="sea-card">
-          <div>
-            <span class="sea-price">Вход 100 бат (или 350–450 бат с трансфером)</span>
-            <h3 style="margin-top:10px;">🏖️ Военный пляж Сай Кео («Голубая лагуна»)</h3>
-            <p>Ухоженная закрытая бухта на территории базы Королевского флота к югу от Паттайи: мелкий светлый песок, тень хвойных деревьев, пологий вход в лазурную воду и недорогие пляжные кафе. Идеально комбинируется с деревянным <strong>Храмом Истины</strong> на закате.</p>
+          <div class="sea-photo" data-lb="img/day10-samet-bay.jpg" data-cap="Военный пляж Сай Кео (Голубая лагуна ВМФ) и заповедные бухты побережья">
+            <img src="img/day10-samet-bay.jpg" alt="Бирюзовая бухта Военного пляжа в Таиланде" loading="lazy" />
+            <span class="sea-price-tag">Вход 100 бат (или 350–450 бат с трансфером)</span>
+          </div>
+          <div class="sea-body">
+            <h3>🏖️ Военный пляж Сай Кео («Голубая лагуна»)</h3>
+            <p>Закрытая чистая бухта на территории базы Королевского флота: мягкий светлый песок, тень хвойных деревьев и лазурная вода. Отлично стыкуется с резным деревянным <strong>Храмом Истины</strong> в лучах заката.</p>
           </div>
         </div>
       </div>
 
       <div class="sites-bar">
         <div>
-          <div style="font-weight:800; font-size:0.96rem;">Где берём экскурсии без наценки отельных гидов (−30…50%):</div>
-          <div style="font-size:0.84rem; color:var(--muted);">Открытые прайсы онлайн, бронь в Telegram/WhatsApp за 1–2 дня с трансфером из отеля + билеты со скидкой в приложениях:</div>
+          <div style="font-weight:800;font-size:0.95rem;">Где бронируем экскурсии на 30–50% дешевле отельных гидов:</div>
+          <div style="font-size:0.83rem;color:var(--ink-soft);">Открытые прайсы онлайн, трансфер от отеля включён + скидки на входные билеты:</div>
         </div>
         <div class="sites-links">
           <a class="site-chip" href="https://online-pattaya.ru" target="_blank" rel="noopener">online-pattaya.ru ↗</a>
           <a class="site-chip" href="https://online-siam.com" target="_blank" rel="noopener">online-siam.com ↗</a>
           <a class="site-chip" href="https://7tour-online.ru" target="_blank" rel="noopener">7tour-online.ru ↗</a>
-          <a class="site-chip" href="https://www.klook.com" target="_blank" rel="noopener">Klook (билеты/снорклинг) ↗</a>
+          <a class="site-chip" href="https://www.klook.com" target="_blank" rel="noopener">Klook ↗</a>
           <a class="site-chip" href="https://www.trip.com" target="_blank" rel="noopener">Trip.com Tours ↗</a>
         </div>
       </div>
     </section>
 
-    <!-- DAY BY DAY PLAN -->
+    <!-- 14-DAY PHOTO ITINERARY -->
     <section id="plan">
       <div class="section-head">
-        <div class="section-tag">Посуточный тайминг</div>
-        <h2>План на каждый день: 13 – 28 февраля</h2>
-        <p class="section-desc">Баланс ярких впечатлений и спокойного отдыха без ранних подъёмов каждый день и прогулок в полуденный зной.</p>
+        <div class="section-kicker">Посуточный сценарий · Фото на каждый день</div>
+        <h2>14 дней контрастов, моря и удовольствия</h2>
+        <p class="section-desc">
+          Маршрут подстроен под тайские длинные выходные (20–22 февраля): в пик мы в открытом море и в спа, а на Ко Самет и Ко Лан едем в пустые будни.
+        </p>
       </div>
 
       <div class="filter-tabs">
-        <button class="tab-btn active" onclick="filterDays('all', this)">Все дни (14)</button>
+        <button class="tab-btn active" onclick="filterDays('all', this)">Все 14 дней</button>
         <button class="tab-btn" onclick="filterDays('bkk', this)">Бангкок (3 н.)</button>
-        <button class="tab-btn" onclick="filterDays('pty1', this)">Паттайя и острова (5 н.)</button>
+        <button class="tab-btn" onclick="filterDays('pty1', this)">Паттайя + острова (5 н.)</button>
         <button class="tab-btn" onclick="filterDays('samet', this)">Ко Самет (1 н.)</button>
         <button class="tab-btn" onclick="filterDays('pty2', this)">На-Джомтьен 1-я линия (4 н.)</button>
       </div>
 
-      <div class="days-list" id="daysList">
+      <div class="days-grid" id="daysList">
 
-        <div class="day-item" data-seg="bkk">
-          <div class="day-date">
-            <div class="d-num">Старт + День 1</div>
-            <div class="d-cal">Сб 13.02 – Вс 14.02</div>
-            <span class="d-loc">Бангкок</span>
+        <div class="day-card" data-seg="bkk">
+          <div class="day-thumb" data-lb="img/day01-bkk-arrival.jpg" data-cap="День 1 · Вечерний Бангкок и огни Чао Прайи">
+            <img src="img/day01-bkk-arrival.jpg" alt="Вечерний Бангкок" loading="lazy" />
+            <span class="day-pill">Старт + День 1</span>
           </div>
-          <div class="day-content">
-            <h4>Вылет Emirates и вечерний прилёт в Бангкок</h4>
-            <p>Вылет в субботу 13.02 в 21:45 (DME), пересадка в Дубае и прилёт в Бангкок (BKK) 14.02 в 20:10. Такси по хайвею (35–45 мин, ~400 бат) или метро ARL+MRT (45–50 мин, 60 бат/чел) → заселение в <strong>ibis Styles Silom</strong>, лёгкий ужин на Силоме или коктейль на крыше <em>BOHO</em>.</p>
+          <div class="day-body">
+            <div class="day-meta"><span class="day-cal">Сб 13.02 → Вс 14.02</span><span class="day-loc">Бангкок</span></div>
+            <h4>Вылет Emirates (21:45) и вечерний прилёт в Бангкок (20:10)</h4>
+            <p>Заселение в <strong>ibis Styles Silom</strong> (~35–45 мин на такси или 50 мин на метро), тёплый вечерний воздух, лёгкий ужин на Силоме и первый коктейль на крыше <em>BOHO</em>.</p>
+            <div class="day-tags"><span class="d-tag">✈️ Emirates DME → BKK</span><span class="d-tag">🍸 Руфтоп BOHO</span></div>
           </div>
         </div>
 
-        <div class="day-item" data-seg="bkk">
-          <div class="day-date">
-            <div class="d-num">День 2</div>
-            <div class="d-cal">Пн · 15 февраля</div>
-            <span class="d-loc">Бангкок</span>
+        <div class="day-card" data-seg="bkk">
+          <div class="day-thumb" data-lb="img/day02-wat-arun.jpg" data-cap="День 2 · Фарфоровый храм Ват Арун над рекой Чао Прайя">
+            <img src="img/day02-wat-arun.jpg" alt="Храм Ват Арун в Бангкоке" loading="lazy" />
+            <span class="day-pill">День 2</span>
           </div>
-          <div class="day-content">
-            <h4>Храмы Старого города, река Чао Прайя, ICONSIAM и неоновый Чайнатаун</h4>
-            <p>Утром без жары за 12 минут на синем MRT едем к Лежащему Будде (<strong>Ват Пхо</strong>) и Большому дворцу → паром через реку к фарфоровому <strong>Ват Аруну</strong> → кораблик до грандиозного <strong>ICONSIAM</strong> (обед на прохладном крытом «плавучем рынке» <em>SookSiam</em>) → сиеста у бассейна на крыше → вечером стритфуд и коктейльные бары в <strong>Чайнатауне</strong> (или видовой ужин напротив подсвеченного Ват Аруна).</p>
-          </div>
-        </div>
-
-        <div class="day-item" data-seg="bkk">
-          <div class="day-date">
-            <div class="d-num">День 3</div>
-            <div class="d-cal">Вт · 16 февраля</div>
-            <span class="d-loc">Бангкок</span>
-          </div>
-          <div class="day-content">
-            <h4>Вараны в Люмпини, зелёный оазис Джима Томпсона и закат на высоте 314 м</h4>
-            <p>Утренняя прогулка в <strong>парке Люмпини</strong> (5 мин от отеля) и по «зелёному мосту» в Бенджакитти → тиковый дом-музей <strong>Джима Томпсона</strong> + обед и шопинг в <em>Siam Paragon</em> → тайский массаж в <em>Health Land / Let's Relax</em> → в 17:15 закат и стеклянный пол на 78-м этаже <strong>Mahanakhon SkyWalk</strong> (1 остановка от отеля!) → ужин Мишлен Bib Gourmand и руфтоп <em>Tichuca</em> или <em>Vertigo</em>.</p>
+          <div class="day-body">
+            <div class="day-meta"><span class="day-cal">Пн · 15 февраля</span><span class="day-loc">Бангкок</span></div>
+            <h4>Храмы Старого города, река, ICONSIAM и неоновый Чайнатаун</h4>
+            <p>Утром на метро без жары к Лежащему Будде (<strong>Ват Пхо</strong>), паром к фарфоровому <strong>Ват Аруну</strong> и кораблик в грандиозный <strong>ICONSIAM</strong> (обед в крытом рынке <em>SookSiam</em>). После бассейна — вечерний <strong>Чайнатаун</strong> или видовой ужин напротив подсвеченного Ват Аруна.</p>
+            <div class="day-tags"><span class="d-tag">⛩️ Ват Пхо + Ват Арун</span><span class="d-tag">🛥️ Река и ICONSIAM</span><span class="d-tag">🏮 Чайнатаун</span></div>
           </div>
         </div>
 
-        <div class="day-item" data-seg="pty1">
-          <div class="day-date">
-            <div class="d-num">День 4</div>
-            <div class="d-cal">Ср · 17 февраля</div>
-            <span class="d-loc">Паттайя №1</span>
+        <div class="day-card" data-seg="bkk">
+          <div class="day-thumb" data-lb="img/day03-mahanakhon.jpg" data-cap="День 3 · Панорама Бангкока с крыши King Power Mahanakhon (314 м)">
+            <img src="img/day03-mahanakhon.jpg" alt="Вид с крыши Mahanakhon в Бангкоке" loading="lazy" />
+            <span class="day-pill">День 3</span>
           </div>
-          <div class="day-content">
-            <h4>Переезд на минивэне в Паттайю и песчаный пляж на 24-м этаже Arbour</h4>
-            <p>В 11:00 выезд на комфортном минивэне Toyota Commuter «от двери до двери» (2–2,5 ч, 1 700–2 200 бат за машину) → заселение в <strong>Arbour Hotel and Residence</strong> → отдых у инфинити-бассейна и на песчаном пляже на крыше + сауна → вечером бесплатным шаттлом отеля едем в <strong>Terminal 21</strong> и гуляем у моря.</p>
-          </div>
-        </div>
-
-        <div class="day-item" data-seg="pty1">
-          <div class="day-date">
-            <div class="d-num">День 5</div>
-            <div class="d-cal">Чт · 18 февраля</div>
-            <span class="d-loc">Остров Ко Лан</span>
-          </div>
-          <div class="day-content">
-            <h4>Бирюзовые бухты острова Ко Лан (в будний день без толп!)</h4>
-            <p>Утром с пирса Бали Хай отправляемся на <strong>Ко Лан</strong>: белоснежный пляж <strong>Tien Beach</strong> с деревянным променадом над прозрачной водой и уединённая северная бухта <strong>Ta Yai Beach</strong>. Обед свежими морепродуктами у воды, возвращение на материк к закату и вечерний массаж.</p>
+          <div class="day-body">
+            <div class="day-meta"><span class="day-cal">Вт · 16 февраля</span><span class="day-loc">Бангкок</span></div>
+            <h4>Вараны в парке Люмпини, дом Джима Томпсона и закат на 314 м</h4>
+            <p>Утренняя прогулка в <strong>Люмпини</strong> (5 мин от отеля), тиковый сад <strong>Джима Томпсона</strong>, шопинг в <em>Siam Paragon</em> и тайский массаж. К 17:15 — закат на стеклянном полу 78-го этажа <strong>Mahanakhon SkyWalk</strong> и руфтоп-бар <em>Tichuca</em> / <em>Vertigo</em>.</p>
+            <div class="day-tags"><span class="d-tag">🦎 Парк Люмпини</span><span class="d-tag">🏙️ SkyWalk 314 м</span><span class="d-tag">💆 Тайский массаж</span></div>
           </div>
         </div>
 
-        <div class="day-item" data-seg="pty1">
-          <div class="day-date">
-            <div class="d-num">День 6</div>
-            <div class="d-cal">Пт · 19 февраля</div>
-            <span class="d-loc">Саттахип + Север</span>
+        <div class="day-card" data-seg="pty1">
+          <div class="day-thumb" data-lb="img/day04-pattaya-bay.jpg" data-cap="День 4 · Инфинити-бассейн и курортный старт в Паттайе">
+            <img src="img/day04-pattaya-bay.jpg" alt="Инфинити бассейн на крыше в Таиланде" loading="lazy" />
+            <span class="day-pill">День 4</span>
           </div>
-          <div class="day-content">
-            <h4>Военный пляж «Голубая лагуна» и деревянный Храм Истины на закате</h4>
-            <p>С утра до 15:00 — закрытый <strong>Военный пляж Сай Кео</strong> на территории базы ВМФ (лазурная спокойная вода и тень хвойных деревьев, пока не начались выходные). К 16:30 едем в грандиозный резной <strong>Храм Истины (Sanctuary of Truth)</strong> на мысе у моря и ужинаем на берегу Вонгамата (<em>Surf &amp; Turf / The Glass House Silver</em>).</p>
-          </div>
-        </div>
-
-        <div class="day-item" data-seg="pty1">
-          <div class="day-date">
-            <div class="d-num">День 7</div>
-            <div class="d-cal">Сб · 20 февраля</div>
-            <span class="d-loc">Открытое море</span>
-          </div>
-          <div class="day-content">
-            <h4>⛵ Морской хит №1: Парусный катамаран на необитаемые Ко Пай и риф Ко Рин</h4>
-            <p>В первый день тайских праздников уходим от береговой суеты в открытый залив на большом катамаране <strong>Serenity Yachting</strong> (или <em>Dolce Vita</em>): дикий пляж Бамбукового острова <strong>Ко Пай</strong>, снорклинг на коралловом рифе <strong>Ко Рин</strong>, SUP-доски, каяки, горка в море, горячий обед и закат под парусом. Вечером закидываем вещи в стиралку прямо в номере.</p>
+          <div class="day-body">
+            <div class="day-meta"><span class="day-cal">Ср · 17 февраля</span><span class="day-loc">Паттайя №1</span></div>
+            <h4>Минивэн в Паттайю и песчаный пляж на 24-м этаже Arbour</h4>
+            <p>В 11:00 выезжаем на комфортном минивэне (2–2,5 ч) и заселяемся в просторные 35 м² <strong>Arbour Hotel &amp; Residence</strong>. Проводим день на песчаном пляже крыши у инфинити-бассейна и в сауне, а вечером бесплатным шаттлом едем в <strong>Terminal 21</strong>.</p>
+            <div class="day-tags"><span class="d-tag">🚐 Минивэн 2 ч</span><span class="d-tag">🏖️ Пляж на 24 эт.</span><span class="d-tag">🛍️ Terminal 21</span></div>
           </div>
         </div>
 
-        <div class="day-item" data-seg="pty1">
-          <div class="day-date">
-            <div class="d-num">День 8</div>
-            <div class="d-cal">Вс · 21 февраля</div>
-            <span class="d-loc">Паттайя · Спа</span>
+        <div class="day-card" data-seg="pty1">
+          <div class="day-thumb" data-lb="img/day05-kohlarn.jpg" data-cap="День 5 · Бирюзовая вода острова Ко Лан в будний четверг">
+            <img src="img/day05-kohlarn.jpg" alt="Пляж острова Ко Лан" loading="lazy" />
+            <span class="day-pill">День 5</span>
           </div>
-          <div class="day-content">
-            <h4>День Makha Bucha: японский онсен-спа, панорама бухты и ночной рынок</h4>
-            <p>В национальный праздник на островах максимум местных, поэтому устраиваем идеальный релакс-день: долгий завтрак на 23-м этаже, смотровая площадка <strong>Pattaya Viewpoint</strong>, видовое кафе над обрывом (<em>The Sky Gallery</em>), термальные минеральные ванны и массаж в японском комплексе <strong>Yunomori Onsen &amp; Spa</strong>, а вечером — колоритный рынок <strong>Thepprasit Night Market</strong> с манго и морепродуктами на гриле.</p>
-          </div>
-        </div>
-
-        <div class="day-item" data-seg="samet">
-          <div class="day-date">
-            <div class="d-num">День 9</div>
-            <div class="d-cal">Пн · 22 февраля</div>
-            <span class="d-loc">Остров Ко Самет</span>
-          </div>
-          <div class="day-content">
-            <h4>🏝️ Побег налегке на пустеющий остров-нацпарк Ко Самет</h4>
-            <p>В 10:30 выезжаем из <em>Arbour</em>, по пути на 5 минут оставляем чемоданы в камере хранения <em>The Standard</em> и с маленькими рюкзаками едем на фирменный пирс <strong>Ao Prao Pier</strong>. В <strong>13:30</strong> бесплатный кораблик отеля увозит нас на <strong>Ко Самет</strong> (местные утром уже уехали!): заселение в <strong>Baan Ploy Sea</strong>, оранжевый бассейн над водой, а вечером — ужин прямо на белом песке пляжа Сай Кео и знаменитое <strong>огненное шоу</strong>!</p>
+          <div class="day-body">
+            <div class="day-meta"><span class="day-cal">Чт · 18 февраля</span><span class="day-loc">Остров Ко Лан</span></div>
+            <h4>Бирюзовые бухты острова Ко Лан (в пустой четверг!)</h4>
+            <p>Утром уплываем на <strong>Ко Лан</strong>: белоснежный <strong>Tien Beach</strong> с прогулочным мостиком над прозрачной водой и уютная скалистая бухта <strong>Ta Yai Beach</strong>. Обед свежими морепродуктами прямо у моря и возвращение к закату.</p>
+            <div class="day-tags"><span class="d-tag">🌊 Tien Beach</span><span class="d-tag">🦀 Обед на берегу</span><span class="d-tag">🏝️ Ta Yai Beach</span></div>
           </div>
         </div>
 
-        <div class="day-item" data-seg="samet">
-          <div class="day-date">
-            <div class="d-num">День 10</div>
-            <div class="d-cal">Вт · 23 февраля</div>
-            <span class="d-loc">Самет → На-Джомтьен</span>
+        <div class="day-card" data-seg="pty1">
+          <div class="day-thumb" data-lb="img/day06-sanctuary.jpg" data-cap="День 6 · Грандиозный деревянный Храм Истины (Sanctuary of Truth) на мысе у моря">
+            <img src="img/day06-sanctuary.jpg" alt="Храм Истины в Паттайе" loading="lazy" />
+            <span class="day-pill">День 6</span>
           </div>
-          <div class="day-content">
-            <h4>Полдня на тихом острове и заселение на 1-ю линию в The Standard (Hyatt)</h4>
-            <p>Утреннее купание и каяки в прозрачной бухте, завтрак над морем, обед на берегу и обратный бесплатный кораблик в <strong>15:00</strong>. Через час заселяемся в дизайнерские 42-метровые номера <strong>The Standard, Pattaya Na Jomtien</strong>, ловим закатный Happy Hour «1+1» и ужинаем ногами в песке в бич-клабе <strong>Esmé</strong>.</p>
-          </div>
-        </div>
-
-        <div class="day-item" data-seg="pty2">
-          <div class="day-date">
-            <div class="d-num">День 11</div>
-            <div class="d-cal">Ср · 24 февраля</div>
-            <span class="d-loc">На-Джомтьен</span>
-          </div>
-          <div class="day-content">
-            <h4>Курортный чилл на 1-й линии и свежие крабы в рыбацком Банг Сарае</h4>
-            <p>День без будильников: первая линия моря, SUP-доски из <em>The Surf Shack</em>, взрослый руфтоп-бассейн <strong>Mmhmmm (18+)</strong> и дневные коктейли «1+1». Вечером за 10 минут доезжаем до аутентичной рыбацкой деревушки <strong>Банг Сарай</strong> на ужин в ресторанчике на сваях прямо над водой.</p>
+          <div class="day-body">
+            <div class="day-meta"><span class="day-cal">Пт · 19 февраля</span><span class="day-loc">Саттахип + Север</span></div>
+            <h4>Военный пляж «Голубая лагуна» и Храм Истины на закате</h4>
+            <p>Утро и день — на закрытом <strong>Военном пляже Сай Кео</strong> в тени хвойных деревьев с лазурной водой. К 16:30 едем в монументальный резной <strong>Храм Истины</strong> на мысе у моря и завершаем день ужином на берегу Вонгамата (<em>Surf &amp; Turf</em>).</p>
+            <div class="day-tags"><span class="d-tag">🏖️ Военный пляж ВМФ</span><span class="d-tag">🏛️ Храм Истины</span><span class="d-tag">🌅 Ужин у моря</span></div>
           </div>
         </div>
 
-        <div class="day-item" data-seg="pty2">
-          <div class="day-date">
-            <div class="d-num">День 12</div>
-            <div class="d-cal">Чт · 25 февраля</div>
-            <span class="d-loc">Рифы Саттахипа</span>
+        <div class="day-card" data-seg="pty1">
+          <div class="day-thumb" data-lb="img/day07-catamaran.jpg" data-cap="День 7 · Парусный катамаран к необитаемым островам Ко Пай и рифу Ко Рин">
+            <img src="img/day07-catamaran.jpg" alt="Парусный катамаран в открытом море" loading="lazy" />
+            <span class="day-pill">День 7 · ХИТ</span>
           </div>
-          <div class="day-content">
-            <h4>🐠 Морской хит №2: «Изумрудный остров» Ко Кхам или снорклинг Nemo Island</h4>
-            <p>Всего 25 минут от отеля до заповедного пирса Самае Сан! Полдня на выбор: белоснежный остров ВМФ <strong>Ко Кхам</strong> с водой цвета Мальдив и каяками либо катер <strong>Nemo Island</strong> к живым коралловым садам и рыбкам-клоунам с бесплатной подводной фотосессией и съёмкой с дрона. К 15:30 уже в отеле, закат в <em>The Glass House Boho</em>.</p>
-          </div>
-        </div>
-
-        <div class="day-item" data-seg="pty2">
-          <div class="day-date">
-            <div class="d-num">День 13</div>
-            <div class="d-cal">Пт · 26 февраля</div>
-            <span class="d-loc">На-Джомтьен</span>
-          </div>
-          <div class="day-content">
-            <h4>Море, Скала Золотого Будды, озёра Silverlake и праздничный ужин</h4>
-            <p>Утром и днём — море и бассейны <em>The Standard</em>. Ближе к закату (15 мин езды) — монументальная 130-метровая <strong>Скала Золотого Будды (Khao Chi Chan)</strong> и живописные холмы <strong>Silverlake</strong>, а вечером — красивый прощальный ужин на пляже (<em>Cave Beach Club / The Glass House</em>).</p>
+          <div class="day-body">
+            <div class="day-meta"><span class="day-cal">Сб · 20 февраля</span><span class="day-loc">Открытое море</span></div>
+            <h4>⛵ Парусный катамаран на необитаемые Ко Пай и риф Ко Рин</h4>
+            <p>В первый день тайских выходных уходим в открытый залив на большом катамаране <strong>Serenity Yachting</strong>: дикий белый пляж Бамбукового острова, снорклинг над кораллами, SUP, каяки, горка с палубы, BBQ-обед и закат под парусом. Вечером закидываем вещи в стиралку прямо в номере!</p>
+            <div class="day-tags"><span class="d-tag">⛵ Катамаран Serenity</span><span class="d-tag">🤿 Риф Ко Рин</span><span class="d-tag">🧺 Свежие вещи к 2-й неделе</span></div>
           </div>
         </div>
 
-        <div class="day-item" data-seg="pty2">
-          <div class="day-date">
-            <div class="d-num">День 14 + Вылет</div>
-            <div class="d-cal">Сб 27.02 → Вс 28.02</div>
-            <span class="d-loc">Море → BKK → Москва</span>
+        <div class="day-card" data-seg="pty1">
+          <div class="day-thumb" data-lb="img/day08-nightmarket.jpg" data-cap="День 8 · Вечерний тайский ночной рынок со стритфудом и манго">
+            <img src="img/day08-nightmarket.jpg" alt="Ночной рынок в Таиланде" loading="lazy" />
+            <span class="day-pill">День 8</span>
           </div>
-          <div class="day-content">
-            <h4>Полный финальный день у моря без доплаты за ночь и ночной рейс Emirates</h4>
-            <p>Спокойное утро на пляже, чекаут в 12:00 (просим late check-out до 14:00), оставляем чемоданы и до вечера отдыхаем у бассейна и в <em>Esmé Beach Club</em>, принимаем душ и ужинаем на закате. В <strong>21:00</strong> прямой выезд по хайвею в аэропорт BKK (~1 ч 40 мин) → вылет <strong>Emirates в 02:00 (28.02)</strong>, короткая стыковка в Дубае 2 ч 40 мин и прилёт в Москву в воскресенье в <strong>14:35</strong>!</p>
+          <div class="day-body">
+            <div class="day-meta"><span class="day-cal">Вс · 21 февраля</span><span class="day-loc">Паттайя · Спа</span></div>
+            <h4>Японский онсэн-спа, смотровые и колоритный ночной рынок</h4>
+            <p>В тайский праздник Makha Bucha на островах пик местных — устраиваем день релакса: долгий панорамный завтрак на 23-м этаже, видовое кафе над бухтой (<em>The Sky Gallery</em>), термальные ванны <strong>Yunomori Onsen &amp; Spa</strong> и вечерний <strong>Thepprasit Night Market</strong>.</p>
+            <div class="day-tags"><span class="d-tag">♨️ Yunomori Onsen</span><span class="d-tag">🌄 Pattaya Viewpoint</span><span class="d-tag">🥭 Ночной рынок</span></div>
+          </div>
+        </div>
+
+        <div class="day-card" data-seg="samet">
+          <div class="day-thumb" data-lb="img/day09-samet-beach.jpg" data-cap="День 9 · Вечернее огненное шоу на белом песке Ко Самета">
+            <img src="img/day09-samet-beach.jpg" alt="Огненное шоу на пляже Ко Самета" loading="lazy" />
+            <span class="day-pill">День 9 · Остров</span>
+          </div>
+          <div class="day-body">
+            <div class="day-meta"><span class="day-cal">Пн · 22 февраля</span><span class="day-loc">Остров Ко Самет</span></div>
+            <h4>🏝️ Побег налегке на пустеющий Ко Самет и огненное шоу</h4>
+            <p>Закидываем чемоданы по пути в камеру хранения <em>The Standard</em> и с рюкзаками садимся в <strong>13:30</strong> на бесплатный кораблик <strong>Baan Ploy Sea</strong>. Оранжевый бассейн над водой, а вечером — ужин ногами в белом песке на Сай Кео и знаменитое <strong>огненное шоу</strong>!</p>
+            <div class="day-tags"><span class="d-tag">🎒 Налегке без чемоданов</span><span class="d-tag">🔥 Fire Show на пляже</span></div>
+          </div>
+        </div>
+
+        <div class="day-card" data-seg="samet">
+          <div class="day-thumb" data-lb="img/day10-samet-bay.jpg" data-cap="День 10 · Утренняя прозрачная бухта на Ко Самете перед переездом в The Standard">
+            <img src="img/day10-samet-bay.jpg" alt="Прозрачная бухта на острове Ко Самет" loading="lazy" />
+            <span class="day-pill">День 10</span>
+          </div>
+          <div class="day-body">
+            <div class="day-meta"><span class="day-cal">Вт · 23 февраля</span><span class="day-loc">Самет → На-Джомтьен</span></div>
+            <h4>Полдня на тихом Самете и заезд на 1-ю линию в The Standard</h4>
+            <p>Утреннее море и каяки в пустой бухте, обед на берегу и бесплатный кораблик обратно в <strong>15:00</strong>. Через час заселяемся в дизайнерские 42 м² <strong>The Standard (Hyatt, 2025)</strong> и отмечаем закат коктейлями «1+1» в бич-клабе <strong>Esmé</strong>.</p>
+            <div class="day-tags"><span class="d-tag">🛶 Утренние каяки</span><span class="d-tag">✨ Заезд в The Standard</span><span class="d-tag">🍹 Happy Hour 1+1</span></div>
+          </div>
+        </div>
+
+        <div class="day-card" data-seg="pty2">
+          <div class="day-thumb" data-lb="img/day11-bangsaray.jpg" data-cap="День 11 · Свежие морепродукты на гриле в рыбацкой деревне Банг Сарай">
+            <img src="img/day11-bangsaray.jpg" alt="Свежие королевские креветки на гриле" loading="lazy" />
+            <span class="day-pill">День 11</span>
+          </div>
+          <div class="day-body">
+            <div class="day-meta"><span class="day-cal">Ср · 24 февраля</span><span class="day-loc">На-Джомтьен</span></div>
+            <h4>Курортный чилл на 1-й линии и крабы в рыбацком Банг Сарае</h4>
+            <p>День без будильников: море, SUP-доски, взрослый бассейн <strong>Mmhmmm (18+)</strong> и дневные коктейли «1+1». Вечером за 10 минут доезжаем до рыбацкой деревни <strong>Банг Сарай</strong> — ужин свежайшими крабами и креветками на сваях прямо над водой.</p>
+            <div class="day-tags"><span class="d-tag">🏄 SUP и Mmhmmm 18+</span><span class="d-tag">🦐 Банг Сарай на сваях</span></div>
+          </div>
+        </div>
+
+        <div class="day-card" data-seg="pty2">
+          <div class="day-thumb" data-lb="img/day12-kohkham.jpg" data-cap="День 12 · Изумрудная лагуна Ко Кхам и коралловый снорклинг Nemo Island">
+            <img src="img/day12-kohkham.jpg" alt="Коралловый риф и снорклинг в Таиланде" loading="lazy" />
+            <span class="day-pill">День 12 · ХИТ</span>
+          </div>
+          <div class="day-body">
+            <div class="day-meta"><span class="day-cal">Чт · 25 февраля</span><span class="day-loc">Рифы Саттахипа</span></div>
+            <h4>🐠 «Изумрудный остров» Ко Кхам или снорклинг Nemo Island с дроном</h4>
+            <p>Всего 25 мин от отеля до заповедного пирса Самае Сан! Полдня на выбор компании: белоснежный лимитированный <strong>Ко Кхам</strong> с водой цвета Мальдив либо катер <strong>Nemo Island</strong> к рыбкам-клоунам с бесплатной подводной фотосессией и видео с дрона для всей четвёрки.</p>
+            <div class="day-tags"><span class="d-tag">🏝️ Ко Кхам ВМФ</span><span class="d-tag">🎥 Фото под водой + дрон</span><span class="d-tag">🌅 Glass House Boho</span></div>
+          </div>
+        </div>
+
+        <div class="day-card" data-seg="pty2">
+          <div class="day-thumb" data-lb="img/day13-khao-chi-chan.jpg" data-cap="День 13 · 130-метровая Скала Золотого Будды (Khao Chi Chan) рядом с На-Джомтьеном">
+            <img src="img/day13-khao-chi-chan.jpg" alt="Скала Золотого Будды Khao Chi Chan" loading="lazy" />
+            <span class="day-pill">День 13</span>
+          </div>
+          <div class="day-body">
+            <div class="day-meta"><span class="day-cal">Пт · 26 февраля</span><span class="day-loc">На-Джомтьен</span></div>
+            <h4>Море, Скала Золотого Будды, озёра Silverlake и прощальный ужин</h4>
+            <p>Ленивое утро на 1-й линии, а ближе к золотому часу (15 мин езды) — монументальная 130-метровая <strong>Скала Золотого Будды (Khao Chi Chan)</strong> и холмы <strong>Silverlake</strong>. Вечером — красивый праздничный ужин на берегу в <em>Cave Beach Club</em> или <em>The Glass House</em>.</p>
+            <div class="day-tags"><span class="d-tag">✨ Khao Chi Chan</span><span class="d-tag">🍷 Silverlake</span><span class="d-tag">🥂 Прощальный ужин</span></div>
+          </div>
+        </div>
+
+        <div class="day-card" data-seg="pty2">
+          <div class="day-thumb" data-lb="img/day14-sunset-beach.jpg" data-cap="День 14 · Последний золотой закат на пляже перед ночным рейсом Emirates">
+            <img src="img/day14-sunset-beach.jpg" alt="Золотой закат на пляже Таиланда" loading="lazy" />
+            <span class="day-pill">День 14 + Вылет</span>
+          </div>
+          <div class="day-body">
+            <div class="day-meta"><span class="day-cal">Сб 27.02 → Вс 28.02</span><span class="day-loc">Море → BKK → Москва</span></div>
+            <h4>Полный день у моря без доплаты за ночь и ночной рейс Emirates (02:00)</h4>
+            <p>Сдаём номер в 12:00 (просим late check-out до 14:00), оставляем чемоданы и до вечера чиллим в <em>Esmé Beach Club</em>, принимаем душ у бассейна и ужинаем на закате. В <strong>21:00</strong> прямой трансфер в BKK (~1 ч 40 мин) → вылет в <strong>02:00</strong>, короткая стыковка 2 ч 40 мин и в <strong>14:35 воскресенья</strong> мы уже в Москве!</p>
+            <div class="day-tags"><span class="d-tag">🌅 Полный день у моря</span><span class="d-tag">✈️ Вс 28.02 · 02:00 → 14:35</span></div>
           </div>
         </div>
 
@@ -1326,81 +1886,163 @@
     <!-- BUDGET -->
     <section id="budget">
       <div class="budget-card">
-        <div class="section-tag">Прозрачная математика</div>
-        <h2>Итоговый бюджет на пару (2 взрослых)</h2>
-        <p class="section-desc">Реальные цены на 22.12.2026 со всеми налогами, сборами, сдаваемым багажом и ежедневными завтраками во всех четырёх отелях.</p>
+        <div class="section-kicker">Прозрачная математика</div>
+        <h2>Полный бюджет за пару (2 взрослых)</h2>
+        <p class="section-desc">Реальные цены на 22.12.2026 со всеми налогами, багажом и ежедневными завтраками <strong>13 из 13 ночей</strong>. Забронируем оба номера через мой Trip.com Diamond по этой же цене.</p>
 
         <table class="budget-table">
           <thead>
             <tr>
               <th>Статья расходов</th>
               <th>Детали</th>
-              <th style="text-align:right;">Сумма за двоих</th>
+              <th style="text-align:right;">Сумма за пару</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>1. Бангкок (3 ночи)</strong></td>
-              <td>ibis Styles Bangkok Silom · Standard · 2 завтрака (~6 348 ₽/н.)</td>
+              <td><strong>1. Бангкок · 3 ночи</strong></td>
+              <td>ibis Styles Bangkok Silom · Standard · 3/3 ночей с завтраками (~6 348 ₽/н.) · отмена до 11.02</td>
               <td class="amt">19 044 ₽</td>
             </tr>
             <tr>
-              <td><strong>2. Паттайя город (5 ночей)</strong></td>
-              <td>Arbour Hotel &amp; Residence 5★ · Premier King 35 м² · 2 завтрака (~7 512 ₽/н.)</td>
+              <td><strong>2. Паттайя город · 5 ночей</strong></td>
+              <td>Arbour Hotel &amp; Residence 5★ · Premier King 35 м² · 5/5 ночей с завтраками (~7 512 ₽/н.)</td>
               <td class="amt">37 558 ₽</td>
             </tr>
             <tr>
-              <td><strong>3. Остров Ко Самет (1 ночь)</strong></td>
-              <td>Baan Ploy Sea · Jungle Deluxe 32 м² · 2 завтрака + кораблик</td>
+              <td><strong>3. Остров Ко Самет · 1 ночь</strong></td>
+              <td>Baan Ploy Sea · Jungle Deluxe 32 м² · 1/1 ночь с завтраками + кораблик · отмена до 22.01</td>
               <td class="amt">10 994 ₽</td>
             </tr>
             <tr>
-              <td><strong>4. На-Джомтьен 1-я линия (4 ночи)</strong></td>
-              <td>The Standard (Hyatt, 2025) · Standard King 42 м² · 2 завтрака (~10 136 ₽/н.)</td>
+              <td><strong>4. На-Джомтьен 1-я линия · 4 ночи</strong></td>
+              <td>The Standard (Hyatt, 2025) · Standard King 42 м² · 4/4 ночей с завтраками (~10 136 ₽/н.) · отмена до 06.02</td>
               <td class="amt">40 544 ₽</td>
             </tr>
-            <tr>
-              <td><strong>Все отели за 13 ночей</strong></td>
-              <td><strong>Средняя цена по поездке: ~8 318 ₽ / ночь за номер с завтраками</strong></td>
+            <tr class="sub-row">
+              <td><strong>Итого все 4 отеля (13 ночей)</strong></td>
+              <td><strong>🍳 13 из 13 ночей с завтраками · средняя ~8 318 ₽ / ночь за номер</strong></td>
               <td class="amt" style="color:var(--teal);">108 140 ₽</td>
             </tr>
             <tr>
               <td><strong>Перелёт Emirates туда-обратно</strong></td>
-              <td>Багаж 25 кг · 163 335 ₽ минус кэшбэк Т-Банка 11 433 ₽ при оплате картой</td>
+              <td>Сб 13.02 (21:45) → Вс 28.02 (14:35) · багаж 25 кг · 163 335 ₽ минус кэшбэк Т-Банка 11 433 ₽</td>
               <td class="amt">151 902 ₽</td>
             </tr>
           </tbody>
         </table>
 
-        <div class="budget-total-row">
+        <div class="budget-total-banner">
           <div>
-            <div style="font-size:0.82rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--muted);">Итого перелёт Emirates + все 4 отеля с завтраками</div>
-            <div class="sum-main">~260 042 ₽ за пару</div>
-            <div style="font-size:0.83rem; color:#d0e0e5; margin-top:2px;">(К оплате до прихода кэшбэка — 271 475 ₽; в 3 из 4 отелей действует бесплатная отмена)</div>
+            <div style="font-size:0.78rem;text-transform:uppercase;letter-spacing:0.07em;color:#9DD6D1;font-weight:700;">Итого за пару · перелёт Emirates + 13 ночей в 4 отелях с завтраками</div>
+            <div class="sum-main">~260 042 ₽ нетто</div>
+            <div class="sum-sub">К оплате сразу до кэшбэка Т-Банка: <strong>271 475 ₽ за пару</strong> (вариант Т-Путешествия с багажом 30 кг: ~277 тыс. ₽ нетто)</div>
           </div>
-          <div class="sum-pp">≈ 130 000 ₽ / чел. 🔥</div>
+          <div class="sum-pill">
+            <strong>≈ 130 000 ₽ / чел.</strong>
+            <span>Ровно 2 недели отпуска 🔥</span>
+          </div>
         </div>
+
+        <div class="onsite-note">
+          💡 <strong>Ориентир доп. расходов на месте (за пару на 2 недели):</strong> ~55 000–75 000 ₽ — включает все ужины и обеды, трансферы/минивэн на четверых, катамаран на Ко Пай, Ко Кхам/Nemo Island, билеты на Mahanakhon и Храм Истины, массажи и онсэн (без шопинга).
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section id="go">
+      <div class="cta-card">
+        <div class="section-kicker">Финальный шаг</div>
+        <h2>Ну что, Саша и Лера — летим? 🌴</h2>
+        <p class="cta-sub">
+          Весь маршрут уже проверен по живым ценам и датам: остаётся только синхронизировать отпуск на 15–28 февраля и зафиксировать билеты с отелями, пока горят эти тарифы.
+        </p>
+
+        <div class="steps-3">
+          <div class="step-mini">
+            <span class="s-n">Шаг 1 · Сегодня</span>
+            <strong>Утверждаем даты 13–28.02</strong>
+            <p>Ровно 2 календарные недели отпуска — берём Emirates одновременно, чтобы лететь одними рейсами.</p>
+          </div>
+          <div class="step-mini">
+            <span class="s-n">Шаг 2 · Сразу после билетов</span>
+            <strong>Фиксируем 4 отеля через Diamond</strong>
+            <p>Бронируем через мой Trip.com Diamond со скидками и купонами — 3 из 4 отелей вообще с бесплатной отменой.</p>
+          </div>
+          <div class="step-mini">
+            <span class="s-n">Шаг 3 · В январе</span>
+            <strong>Добираем катамаран и минивэн</strong>
+            <p>За пару недель до вылета бронируем общий минивэн из Бангкока и парусный катамаран Serenity на 20.02.</p>
+          </div>
+        </div>
+
+        <div class="urgency-note">⚡ В Baan Ploy Sea и The Standard (2025) по этой цене осталось 5 номеров — лучше не тянуть!</div>
       </div>
     </section>
 
   </main>
 
   <footer>
-    Собрано с любовью для идеального февраля 2027 · Паша &amp; Карина × Саша &amp; Лера 🌴✈️
+    Собрано для идеального февраля 2027 · Паша &amp; Карина × Саша &amp; Лера 🌴✈️
   </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Закрыть">&times;</button>
+    <button class="lb-prev" id="lbPrev" aria-label="Назад">&#8249;</button>
+    <div class="lb-inner">
+      <img id="lbImg" src="" alt="" />
+      <div class="lb-cap" id="lbCap"></div>
+    </div>
+    <button class="lb-next" id="lbNext" aria-label="Вперёд">&#8250;</button>
+  </div>
 
   <script>
     function filterDays(seg, btn) {
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
-      document.querySelectorAll('.day-item').forEach(item => {
-        if (seg === 'all' || item.dataset.seg === seg) {
-          item.style.display = '';
-        } else {
-          item.style.display = 'none';
-        }
+      document.querySelectorAll('.day-card').forEach(item => {
+        item.style.display = (seg === 'all' || item.dataset.seg === seg) ? '' : 'none';
       });
     }
+
+    // Lightbox for all hotel, excursion, hero and daily photos
+    const lbTriggers = Array.from(document.querySelectorAll('[data-lb]'));
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCap = document.getElementById('lbCap');
+    let lbIndex = 0;
+
+    function openLb(idx) {
+      lbIndex = (idx + lbTriggers.length) % lbTriggers.length;
+      const el = lbTriggers[lbIndex];
+      lbImg.src = el.dataset.lb;
+      lbImg.alt = el.dataset.cap || '';
+      lbCap.textContent = el.dataset.cap || '';
+      lb.classList.add('open');
+      lb.setAttribute('aria-hidden', 'false');
+    }
+
+    function closeLb() {
+      lb.classList.remove('open');
+      lb.setAttribute('aria-hidden', 'true');
+    }
+
+    lbTriggers.forEach((el, i) => {
+      el.addEventListener('click', () => openLb(i));
+    });
+
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    document.getElementById('lbPrev').addEventListener('click', (e) => { e.stopPropagation(); openLb(lbIndex - 1); });
+    document.getElementById('lbNext').addEventListener('click', (e) => { e.stopPropagation(); openLb(lbIndex + 1); });
+    lb.addEventListener('click', (e) => { if (e.target === lb) closeLb(); });
+    document.addEventListener('keydown', (e) => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLb();
+      if (e.key === 'ArrowLeft') openLb(lbIndex - 1);
+      if (e.key === 'ArrowRight') openLb(lbIndex + 1);
+    });
   </script>
 </body>
 </html>
